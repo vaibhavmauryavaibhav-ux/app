@@ -3,20 +3,35 @@ info:
   # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: JEE Command Center API specification
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: lectures
+    description: Lecture management
+  - name: chapters
+    description: Chapter management
+  - name: subjects
+    description: Subject management
+  - name: revisions
+    description: Spaced revision system
+  - name: formulas
+    description: Formula sheet management
+  - name: questions
+    description: Question practice tracker
+  - name: dashboard
+    description: Dashboard & analytics
+  - name: settings
+    description: User settings
 paths:
   /healthz:
     get:
       operationId: healthCheck
       tags: [health]
       summary: Health check
-      description: Returns server health status
       responses:
         "200":
           description: Healthy
@@ -24,13 +39,1211 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  # ── SUBJECTS ──────────────────────────────────────────────────────────
+  /subjects:
+    get:
+      operationId: listSubjects
+      tags: [subjects]
+      summary: List all subjects
+      responses:
+        "200":
+          description: List of subjects
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Subject"
+    post:
+      operationId: createSubject
+      tags: [subjects]
+      summary: Create a subject
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SubjectInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Subject"
+
+  /subjects/{id}:
+    get:
+      operationId: getSubject
+      tags: [subjects]
+      summary: Get a subject
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Subject
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Subject"
+    patch:
+      operationId: updateSubject
+      tags: [subjects]
+      summary: Update a subject
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SubjectUpdate"
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Subject"
+    delete:
+      operationId: deleteSubject
+      tags: [subjects]
+      summary: Delete a subject
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+
+  # ── CHAPTERS ──────────────────────────────────────────────────────────
+  /chapters:
+    get:
+      operationId: listChapters
+      tags: [chapters]
+      summary: List all chapters, optionally filtered by subject
+      parameters:
+        - name: subjectId
+          in: query
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: List of chapters
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Chapter"
+    post:
+      operationId: createChapter
+      tags: [chapters]
+      summary: Create a chapter
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChapterInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Chapter"
+
+  /chapters/{id}:
+    get:
+      operationId: getChapter
+      tags: [chapters]
+      summary: Get a chapter with stats
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Chapter
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Chapter"
+    patch:
+      operationId: updateChapter
+      tags: [chapters]
+      summary: Update a chapter
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ChapterUpdate"
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Chapter"
+    delete:
+      operationId: deleteChapter
+      tags: [chapters]
+      summary: Delete a chapter
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+
+  # ── LECTURES ──────────────────────────────────────────────────────────
+  /lectures:
+    get:
+      operationId: listLectures
+      tags: [lectures]
+      summary: List lectures, optionally filtered
+      parameters:
+        - name: chapterId
+          in: query
+          schema:
+            type: integer
+        - name: subjectId
+          in: query
+          schema:
+            type: integer
+        - name: completed
+          in: query
+          schema:
+            type: boolean
+      responses:
+        "200":
+          description: List of lectures
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Lecture"
+    post:
+      operationId: createLecture
+      tags: [lectures]
+      summary: Create a single lecture
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LectureInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Lecture"
+
+  /lectures/import:
+    post:
+      operationId: importLectures
+      tags: [lectures]
+      summary: Parse and import raw lecture text (bulk import from PW / similar platforms)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ImportLecturesInput"
+      responses:
+        "200":
+          description: Import result summary
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ImportResult"
+
+  /lectures/{id}:
+    get:
+      operationId: getLecture
+      tags: [lectures]
+      summary: Get a lecture
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Lecture
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Lecture"
+    patch:
+      operationId: updateLecture
+      tags: [lectures]
+      summary: Update a lecture (checkboxes, completion date, etc.)
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LectureUpdate"
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Lecture"
+    delete:
+      operationId: deleteLecture
+      tags: [lectures]
+      summary: Delete a lecture
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+
+  /lectures/{id}/complete:
+    post:
+      operationId: completeLecture
+      tags: [lectures]
+      summary: Mark a lecture as completed and auto-generate revision checkpoints
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Lecture with generated revisions
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LectureWithRevisions"
+
+  # ── REVISIONS ─────────────────────────────────────────────────────────
+  /revisions:
+    get:
+      operationId: listRevisions
+      tags: [revisions]
+      summary: List revisions, optionally filtered
+      parameters:
+        - name: lectureId
+          in: query
+          schema:
+            type: integer
+        - name: status
+          in: query
+          schema:
+            type: string
+            enum: [upcoming, due_today, overdue, completed]
+        - name: dueToday
+          in: query
+          schema:
+            type: boolean
+      responses:
+        "200":
+          description: List of revisions
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Revision"
+
+  /revisions/{id}:
+    patch:
+      operationId: updateRevision
+      tags: [revisions]
+      summary: Mark a revision completed or update its status
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/RevisionUpdate"
+      responses:
+        "200":
+          description: Updated revision
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Revision"
+
+  # ── FORMULA SHEETS ────────────────────────────────────────────────────
+  /formulas:
+    get:
+      operationId: listFormulas
+      tags: [formulas]
+      summary: List formula entries, optionally filtered or searched
+      parameters:
+        - name: subjectId
+          in: query
+          schema:
+            type: integer
+        - name: chapterId
+          in: query
+          schema:
+            type: integer
+        - name: search
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: List of formulas
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Formula"
+    post:
+      operationId: createFormula
+      tags: [formulas]
+      summary: Create a formula entry
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/FormulaInput"
+      responses:
+        "201":
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Formula"
+
+  /formulas/{id}:
+    patch:
+      operationId: updateFormula
+      tags: [formulas]
+      summary: Update a formula entry
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/FormulaUpdate"
+      responses:
+        "200":
+          description: Updated
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Formula"
+    delete:
+      operationId: deleteFormula
+      tags: [formulas]
+      summary: Delete a formula entry
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+
+  # ── QUESTION PRACTICE ─────────────────────────────────────────────────
+  /questions:
+    get:
+      operationId: listQuestionStats
+      tags: [questions]
+      summary: List question practice stats per chapter
+      parameters:
+        - name: chapterId
+          in: query
+          schema:
+            type: integer
+        - name: subjectId
+          in: query
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Question practice stats
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/QuestionStat"
+
+  /questions/{chapterId}:
+    put:
+      operationId: upsertQuestionStat
+      tags: [questions]
+      summary: Upsert question practice stats for a chapter
+      parameters:
+        - name: chapterId
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/QuestionStatInput"
+      responses:
+        "200":
+          description: Upserted question stat
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/QuestionStat"
+
+  # ── DASHBOARD (WOW ENDPOINTS) ──────────────────────────────────────────
+  /dashboard/summary:
+    get:
+      operationId: getDashboardSummary
+      tags: [dashboard]
+      summary: Overall JEE preparation dashboard summary
+      responses:
+        "200":
+          description: Dashboard summary statistics
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DashboardSummary"
+
+  /dashboard/daily:
+    get:
+      operationId: getDailyCommandCenter
+      tags: [dashboard]
+      summary: Today's command center — all tasks due today including lectures, HW, notes, revisions
+      responses:
+        "200":
+          description: Daily command center data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DailyCommandCenter"
+
+  /dashboard/backlog:
+    get:
+      operationId: getBacklog
+      tags: [dashboard]
+      summary: Backlog analysis — overdue and pending tasks with estimates
+      responses:
+        "200":
+          description: Backlog summary
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/BacklogSummary"
+
+  /dashboard/analytics:
+    get:
+      operationId: getAnalytics
+      tags: [dashboard]
+      summary: Analytics data for charts (completion trends, study hours, revision trends)
+      parameters:
+        - name: period
+          in: query
+          schema:
+            type: string
+            enum: [week, month, all]
+            default: month
+      responses:
+        "200":
+          description: Analytics data
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Analytics"
+
+  /dashboard/subject/{subjectId}:
+    get:
+      operationId: getSubjectDashboard
+      tags: [dashboard]
+      summary: Per-subject dashboard with completion stats, weak/strong chapters
+      parameters:
+        - name: subjectId
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "200":
+          description: Subject dashboard
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SubjectDashboard"
+
+  # ── SETTINGS ──────────────────────────────────────────────────────────
+  /settings:
+    get:
+      operationId: getSettings
+      tags: [settings]
+      summary: Get user settings (theme, preferences)
+      responses:
+        "200":
+          description: Settings
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Settings"
+    put:
+      operationId: updateSettings
+      tags: [settings]
+      summary: Update user settings
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/SettingsInput"
+      responses:
+        "200":
+          description: Updated settings
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Settings"
+
 components:
   schemas:
     HealthStatus:
       type: object
+      required: [status]
       properties:
         status:
           type: string
-      required:
-        - status
 
+    # ── SUBJECT ──────────────────────────────────────────────────────
+    Subject:
+      type: object
+      required: [id, name, color, createdAt]
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        color:
+          type: string
+        createdAt:
+          type: string
+          format: date-time
+
+    SubjectInput:
+      type: object
+      required: [name]
+      properties:
+        name:
+          type: string
+        color:
+          type: string
+
+    SubjectUpdate:
+      type: object
+      properties:
+        name:
+          type: string
+        color:
+          type: string
+
+    # ── CHAPTER ──────────────────────────────────────────────────────
+    Chapter:
+      type: object
+      required: [id, subjectId, name, order, totalLectures, completedLectures, totalMinutes, completedMinutes, masteryScore, createdAt]
+      properties:
+        id:
+          type: integer
+        subjectId:
+          type: integer
+        name:
+          type: string
+        order:
+          type: integer
+        totalLectures:
+          type: integer
+        completedLectures:
+          type: integer
+        totalMinutes:
+          type: integer
+        completedMinutes:
+          type: integer
+        homeworkProgress:
+          type: number
+        notesProgress:
+          type: number
+        pyqProgress:
+          type: number
+        revisionProgress:
+          type: number
+        masteryScore:
+          type: number
+        createdAt:
+          type: string
+          format: date-time
+
+    ChapterInput:
+      type: object
+      required: [subjectId, name]
+      properties:
+        subjectId:
+          type: integer
+        name:
+          type: string
+        order:
+          type: integer
+
+    ChapterUpdate:
+      type: object
+      properties:
+        name:
+          type: string
+        order:
+          type: integer
+
+    # ── LECTURE ──────────────────────────────────────────────────────
+    Lecture:
+      type: object
+      required: [id, chapterId, subjectId, lectureNumber, title, durationMinutes, dppAvailable, lectureCompleted, homeworkCompleted, notesCompleted, pyqPracticed, modulePracticed, createdAt]
+      properties:
+        id:
+          type: integer
+        chapterId:
+          type: integer
+        subjectId:
+          type: integer
+        lectureNumber:
+          type: integer
+        title:
+          type: string
+        durationMinutes:
+          type: integer
+        dppAvailable:
+          type: boolean
+        isExtraLecture:
+          type: boolean
+        isRescheduled:
+          type: boolean
+        isHomeworkDiscussion:
+          type: boolean
+        isRecorded:
+          type: boolean
+        lectureCompleted:
+          type: boolean
+        homeworkCompleted:
+          type: boolean
+        notesCompleted:
+          type: boolean
+        pyqPracticed:
+          type: boolean
+        modulePracticed:
+          type: boolean
+        completionDate:
+          type: ["string", "null"]
+          format: date-time
+        revisionCount:
+          type: integer
+        createdAt:
+          type: string
+          format: date-time
+
+    LectureInput:
+      type: object
+      required: [chapterId, subjectId, lectureNumber, title, durationMinutes]
+      properties:
+        chapterId:
+          type: integer
+        subjectId:
+          type: integer
+        lectureNumber:
+          type: integer
+        title:
+          type: string
+        durationMinutes:
+          type: integer
+        dppAvailable:
+          type: boolean
+        isExtraLecture:
+          type: boolean
+        isRescheduled:
+          type: boolean
+        isHomeworkDiscussion:
+          type: boolean
+        isRecorded:
+          type: boolean
+
+    LectureUpdate:
+      type: object
+      properties:
+        title:
+          type: string
+        durationMinutes:
+          type: integer
+        dppAvailable:
+          type: boolean
+        lectureCompleted:
+          type: boolean
+        homeworkCompleted:
+          type: boolean
+        notesCompleted:
+          type: boolean
+        pyqPracticed:
+          type: boolean
+        modulePracticed:
+          type: boolean
+        completionDate:
+          type: ["string", "null"]
+          format: date-time
+
+    LectureWithRevisions:
+      type: object
+      required: [lecture, revisions]
+      properties:
+        lecture:
+          $ref: "#/components/schemas/Lecture"
+        revisions:
+          type: array
+          items:
+            $ref: "#/components/schemas/Revision"
+
+    ImportLecturesInput:
+      type: object
+      required: [rawText, subjectName]
+      properties:
+        rawText:
+          type: string
+          description: Raw pasted lecture list text from PW or similar platforms
+        subjectName:
+          type: string
+          description: Subject to assign these lectures to (Physics, Chemistry, Mathematics)
+
+    ImportResult:
+      type: object
+      required: [chaptersCreated, lecturesCreated, totalMinutes]
+      properties:
+        chaptersCreated:
+          type: integer
+        lecturesCreated:
+          type: integer
+        totalMinutes:
+          type: integer
+        chapters:
+          type: array
+          items:
+            $ref: "#/components/schemas/Chapter"
+
+    # ── REVISION ─────────────────────────────────────────────────────
+    Revision:
+      type: object
+      required: [id, lectureId, revisionNumber, dueDate, completed, status]
+      properties:
+        id:
+          type: integer
+        lectureId:
+          type: integer
+        revisionNumber:
+          type: integer
+        dueDate:
+          type: string
+          format: date-time
+        completed:
+          type: boolean
+        completedAt:
+          type: ["string", "null"]
+          format: date-time
+        status:
+          type: string
+          enum: [upcoming, due_today, overdue, completed]
+        lectureTitle:
+          type: ["string", "null"]
+
+    RevisionUpdate:
+      type: object
+      properties:
+        completed:
+          type: boolean
+        completedAt:
+          type: ["string", "null"]
+          format: date-time
+
+    # ── FORMULA ──────────────────────────────────────────────────────
+    Formula:
+      type: object
+      required: [id, subjectId, chapterId, title, content, createdAt]
+      properties:
+        id:
+          type: integer
+        subjectId:
+          type: integer
+        chapterId:
+          type: integer
+        title:
+          type: string
+        content:
+          type: string
+        tags:
+          type: ["string", "null"]
+        createdAt:
+          type: string
+          format: date-time
+
+    FormulaInput:
+      type: object
+      required: [subjectId, chapterId, title, content]
+      properties:
+        subjectId:
+          type: integer
+        chapterId:
+          type: integer
+        title:
+          type: string
+        content:
+          type: string
+        tags:
+          type: string
+
+    FormulaUpdate:
+      type: object
+      properties:
+        title:
+          type: string
+        content:
+          type: string
+        tags:
+          type: string
+
+    # ── QUESTION STATS ────────────────────────────────────────────────
+    QuestionStat:
+      type: object
+      required: [id, chapterId, subjectId, dppSolved, moduleSolved, pyqSolved, mockSolved, completionPercent]
+      properties:
+        id:
+          type: integer
+        chapterId:
+          type: integer
+        subjectId:
+          type: integer
+        dppSolved:
+          type: integer
+        moduleSolved:
+          type: integer
+        pyqSolved:
+          type: integer
+        mockSolved:
+          type: integer
+        completionPercent:
+          type: number
+
+    QuestionStatInput:
+      type: object
+      properties:
+        dppSolved:
+          type: integer
+        moduleSolved:
+          type: integer
+        pyqSolved:
+          type: integer
+        mockSolved:
+          type: integer
+
+    # ── DASHBOARD SCHEMAS ─────────────────────────────────────────────
+    DashboardSummary:
+      type: object
+      required: [overallCompletionPercent, totalLectures, completedLectures, remainingLectures, totalHours, studiedHours, remainingHours, totalRevisionsdue, studyStreakDays, todayTasksCount, backlogCount, jeeReadinessScore, expectedCompletionDate, avgHoursPerDay]
+      properties:
+        overallCompletionPercent:
+          type: number
+        totalLectures:
+          type: integer
+        completedLectures:
+          type: integer
+        remainingLectures:
+          type: integer
+        totalHours:
+          type: number
+        studiedHours:
+          type: number
+        remainingHours:
+          type: number
+        totalRevisionsdue:
+          type: integer
+        studyStreakDays:
+          type: integer
+        todayTasksCount:
+          type: integer
+        backlogCount:
+          type: integer
+        jeeReadinessScore:
+          type: number
+        expectedCompletionDate:
+          type: ["string", "null"]
+        avgHoursPerDay:
+          type: number
+        subjectBreakdown:
+          type: array
+          items:
+            $ref: "#/components/schemas/SubjectBreakdown"
+
+    SubjectBreakdown:
+      type: object
+      required: [subjectId, name, color, completionPercent, completedLectures, totalLectures, studiedHours, totalHours]
+      properties:
+        subjectId:
+          type: integer
+        name:
+          type: string
+        color:
+          type: string
+        completionPercent:
+          type: number
+        completedLectures:
+          type: integer
+        totalLectures:
+          type: integer
+        studiedHours:
+          type: number
+        totalHours:
+          type: number
+        backlogCount:
+          type: integer
+        revisionsDue:
+          type: integer
+
+    DailyCommandCenter:
+      type: object
+      required: [date, pendingLectures, pendingHomework, pendingNotes, pendingPyqs, dueRevisions, overdueRevisions, overdueItems]
+      properties:
+        date:
+          type: string
+        pendingLectures:
+          type: array
+          items:
+            $ref: "#/components/schemas/Lecture"
+        pendingHomework:
+          type: array
+          items:
+            $ref: "#/components/schemas/Lecture"
+        pendingNotes:
+          type: array
+          items:
+            $ref: "#/components/schemas/Lecture"
+        pendingPyqs:
+          type: array
+          items:
+            $ref: "#/components/schemas/Lecture"
+        dueRevisions:
+          type: array
+          items:
+            $ref: "#/components/schemas/Revision"
+        overdueRevisions:
+          type: array
+          items:
+            $ref: "#/components/schemas/Revision"
+        overdueItems:
+          type: integer
+
+    BacklogSummary:
+      type: object
+      required: [totalBacklog, backlogPercent, estimatedDaysToClear, pendingLecturesCount, pendingHomeworkCount, pendingNotesCount, pendingPyqsCount, pendingRevisionsCount]
+      properties:
+        totalBacklog:
+          type: integer
+        backlogPercent:
+          type: number
+        estimatedDaysToClear:
+          type: number
+        pendingLecturesCount:
+          type: integer
+        pendingHomeworkCount:
+          type: integer
+        pendingNotesCount:
+          type: integer
+        pendingPyqsCount:
+          type: integer
+        pendingRevisionsCount:
+          type: integer
+        backlogBySubject:
+          type: array
+          items:
+            $ref: "#/components/schemas/SubjectBacklog"
+
+    SubjectBacklog:
+      type: object
+      required: [subjectId, name, backlogCount, backlogPercent]
+      properties:
+        subjectId:
+          type: integer
+        name:
+          type: string
+        backlogCount:
+          type: integer
+        backlogPercent:
+          type: number
+
+    Analytics:
+      type: object
+      required: [lectureCompletionTrend, studyHoursTrend, revisionTrend, weeklyProgress]
+      properties:
+        lectureCompletionTrend:
+          type: array
+          items:
+            $ref: "#/components/schemas/TrendPoint"
+        studyHoursTrend:
+          type: array
+          items:
+            $ref: "#/components/schemas/TrendPoint"
+        revisionTrend:
+          type: array
+          items:
+            $ref: "#/components/schemas/TrendPoint"
+        weeklyProgress:
+          type: array
+          items:
+            $ref: "#/components/schemas/WeeklyProgress"
+        heatmapData:
+          type: array
+          items:
+            $ref: "#/components/schemas/HeatmapEntry"
+
+    TrendPoint:
+      type: object
+      required: [date, value]
+      properties:
+        date:
+          type: string
+        value:
+          type: number
+
+    WeeklyProgress:
+      type: object
+      required: [week, lecturesCompleted, hoursStudied, revisionsCompleted]
+      properties:
+        week:
+          type: string
+        lecturesCompleted:
+          type: integer
+        hoursStudied:
+          type: number
+        revisionsCompleted:
+          type: integer
+
+    HeatmapEntry:
+      type: object
+      required: [date, count]
+      properties:
+        date:
+          type: string
+        count:
+          type: integer
+
+    SubjectDashboard:
+      type: object
+      required: [subject, completionPercent, hoursStudied, hoursRemaining, backlogCount, revisionCount, chapters]
+      properties:
+        subject:
+          $ref: "#/components/schemas/Subject"
+        completionPercent:
+          type: number
+        hoursStudied:
+          type: number
+        hoursRemaining:
+          type: number
+        backlogCount:
+          type: integer
+        revisionCount:
+          type: integer
+        weakChapters:
+          type: array
+          items:
+            $ref: "#/components/schemas/Chapter"
+        strongChapters:
+          type: array
+          items:
+            $ref: "#/components/schemas/Chapter"
+        chapters:
+          type: array
+          items:
+            $ref: "#/components/schemas/Chapter"
+
+    # ── SETTINGS ─────────────────────────────────────────────────────
+    Settings:
+      type: object
+      required: [id, theme, sidebarCollapsed]
+      properties:
+        id:
+          type: integer
+        theme:
+          type: string
+          enum: [dark, amoled, cyberpunk, nord, dracula, light]
+        sidebarCollapsed:
+          type: boolean
+        targetDate:
+          type: ["string", "null"]
+        dailyStudyGoalHours:
+          type: number
+
+    SettingsInput:
+      type: object
+      properties:
+        theme:
+          type: string
+          enum: [dark, amoled, cyberpunk, nord, dracula, light]
+        sidebarCollapsed:
+          type: boolean
+        targetDate:
+          type: ["string", "null"]
+        dailyStudyGoalHours:
+          type: number

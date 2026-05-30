@@ -1,0 +1,379 @@
+Build a full-stack web application called "JEE Command Center".
+
+This application should function as a professional preparation operating system for JEE 2027.
+
+The user will paste lecture lists directly from Physics Wallah or similar platforms.
+
+Example Input:
+
+1. Electrochemistry 06 : Home Work Discussion || Nernst Equation (Part 02) || NO DPP | 1h:33m
+
+2. Electrochemistry 05 : Home Work Discussion || Nernst Equation | 1h:21m
+
+3. Electrochemistry 04 : Electrode Potential || Galvanic or Voltaic Cell (Part 04) || NO DPP | 1h:03m
+
+4. Electrochemistry 03 : Electrode Potential || Galvanic or Voltaic Cell (Part 03) || Extra Lecture | 1h:58m
+
+The system must automatically parse this data.
+
+---
+
+AUTO EXTRACTION SYSTEM
+
+Extract:
+
+* Subject
+* Chapter Name
+* Lecture Number
+* Lecture Title
+* Duration
+* DPP Status
+* Special Tags
+
+Examples:
+
+NO DPP
+
+Extra Lecture
+
+Rescheduled
+
+Homework Discussion
+
+The parser should work automatically without requiring manual editing.
+
+---
+
+LECTURE OBJECT
+
+Each lecture should contain:
+
+Lecture Number
+
+Lecture Title
+
+Duration
+
+DPP Available (Yes/No)
+
+Lecture Completed Checkbox
+
+Homework Completed Checkbox
+
+Notes Completed Checkbox
+
+PYQ Practice Checkbox
+
+Module Practice Checkbox
+
+Revision Tracker
+
+Completion Date
+
+---
+
+REVISION SYSTEM
+
+When a lecture is completed, automatically create revision checkpoints.
+
+Revision 1 = 1 day
+
+Revision 2 = 3 days
+
+Revision 3 = 7 days
+
+Revision 4 = 21 days
+
+Revision 5 = 60 days
+
+Revision 6 = 120 days
+
+Each revision has:
+
+Due Date
+
+Completed Checkbox
+
+Status:
+
+Upcoming
+
+Due Today
+
+Overdue
+
+Completed
+
+---
+
+CHAPTER SYSTEM
+
+Each chapter should show:
+
+Total Lectures
+
+Completed Lectures
+
+Remaining Lectures
+
+Total Hours
+
+Completed Hours
+
+Remaining Hours
+
+Homework Progress
+
+Notes Progress
+
+PYQ Progress
+
+Revision Progress
+
+Mastery Score
+
+---
+
+SUBJECT DASHBOARD
+
+Physics Dashboard
+
+Chemistry Dashboard
+
+Mathematics Dashboard
+
+Display:
+
+Completion Percentage
+
+Hours Studied
+
+Hours Remaining
+
+Backlog Count
+
+Revision Count
+
+Weak Chapters
+
+Strong Chapters
+
+---
+
+MAIN DASHBOARD
+
+Create a modern dashboard layout similar to:
+
+Notion + Linear + GitHub + Trading Dashboard
+
+Top Statistics Cards:
+
+Overall JEE Completion %
+
+Total Lectures Completed
+
+Total Lectures Remaining
+
+Hours Studied
+
+Hours Remaining
+
+Total Revisions Due
+
+Current Study Streak
+
+Today's Tasks
+
+Backlog Tasks
+
+---
+
+ANALYTICS
+
+Generate charts:
+
+Subject Completion Pie Chart
+
+Lecture Completion Trend
+
+Study Hours Trend
+
+Revision Completion Trend
+
+Weekly Progress Graph
+
+Monthly Progress Graph
+
+---
+
+DAILY COMMAND CENTER
+
+Display:
+
+Today's Lectures
+
+Today's Homework
+
+Today's Notes
+
+Today's PYQs
+
+Today's Revisions
+
+Overdue Tasks
+
+Sort automatically by priority.
+
+---
+
+BACKLOG SYSTEM
+
+Automatically detect:
+
+Pending Lectures
+
+Pending Homework
+
+Pending Notes
+
+Pending PYQs
+
+Pending Revisions
+
+Calculate:
+
+Backlog %
+
+Estimated Days to Clear
+
+---
+
+SMART JEE METRICS
+
+Display:
+
+Total Lecture Hours
+
+Completed Hours
+
+Remaining Hours
+
+Average Hours Studied Per Day
+
+Expected Completion Date
+
+Projected Completion Date
+
+JEE Readiness Score
+
+---
+
+FORMULA SHEET
+
+Sidebar dedicated to formulas.
+
+Structure:
+
+Subject
+
+Chapter
+
+Formula Notes
+
+Searchable.
+
+---
+
+QUESTION PRACTICE TRACKER
+
+For every chapter:
+
+DPP Questions Solved
+
+Module Questions Solved
+
+PYQs Solved
+
+Mock Questions Solved
+
+Completion %
+
+---
+
+THEMES
+
+Theme selector in settings.
+
+Include:
+
+Dark Mode (Default)
+
+AMOLED Black
+
+Cyberpunk
+
+Nord
+
+Dracula
+
+Light Mode
+
+Theme changes should update entire UI instantly.
+
+---
+
+UI DESIGN
+
+Modern dashboard aesthetic.
+
+Collapsible sidebar.
+
+Responsive layout.
+
+Progress bars.
+
+Heatmaps.
+
+Cards.
+
+Interactive graphs.
+
+Animations.
+
+Fast navigation.
+
+---
+
+IMPORT SYSTEM
+
+User should be able to paste hundreds or thousands of lectures at once.
+
+System should automatically:
+
+Detect chapter names
+
+Group lectures correctly
+
+Calculate total hours
+
+Generate checklists
+
+Generate revisions
+
+Generate analytics
+
+---
+
+DATA STORAGE
+
+All data should save automatically.
+
+No manual save button.
+
+Persistent storage required.
+
+---
+
+FINAL GOAL
+
+The application should feel like a professional JEE preparation operating system that gives complete visibility into lectures, homework, notes, revisions, question practice, backlog management, study analytics, completion forecasting, and overall preparation progress.

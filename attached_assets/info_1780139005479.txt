@@ -1,0 +1,657 @@
+1. Basic Mathematics 20 : Irrational Inequalities || Ratios || Question Practice | 2h:26m
+2. Basic Mathematics 19 : Exponential Equation and Inequations || Irrational Equations and Inequalities || Question Practice | 2h:5m
+3. Basic Mathematics 18 : Law of Indices(Exponent Law) || Exponential Function || Question Practice | 2h:14m
+4. Basic Mathematics 17 : Log-Inequality || Law of Indices (Exponent) || Question Practice | 1h:52m
+5. Basic Mathematics 16 : Log-Equations || Log-Inequality || Question Practice (Part 02) || NO DPP | 1h:54m
+6. Basic Mathematics 15 : Log-Equations || Log-Inequality || Question Practice || Rescheduled @04:30 PM | 1h:33m
+7. Basic Mathematics 14 : Logarithm (LOG) || Properties of Log || Question Practice (Part 02) | 1h:59m
+8. Basic Mathematics 13 : Logarithm (LOG) || Properties of Log || Question Practice | 1h:56m
+9. Basic Mathematics 12 : Special Property of MOD and Graph || Logarithm || Question Practice || NO DPP | 1h:52m
+10. Basic Mathematics 11 : Modulus Inequality || Graph and Properties of MOD || Logarithm || Question Practice | 2h:2m
+11. Basic Mathematics 10 : Modulus Inequality || Graph of MOD || Properties of MOD || Question Practice | 1h:56m
+12. Basic Mathematics 09 : Modulus Function (MOD) || Properties of MOD || Modulus Equations || Question Practice | 1h:58m
+13. Basic Mathematics 08 : Modulus Function (MOD) || Properties of MOD || Question Practice | 2h:11m
+14. Basic Mathematics 07 : Trick to Solve Inequality || Simultaneous and Double Inequality || Inequality with Higher Power || Question Practice | 1h:55m
+15. Basic Mathematics 06 : Wavy Curve Method (WCM) || Question Practice | 2h:10m
+16. Basic Mathematics 05 : Basics of Inequality || Wavy Curve Method (WCM) || Question Practice | 1h:57m
+17. Basic Mathematics 04 : Identities || Inequality || Question Practice || NO DPP | 1h:52m
+18. Basic Mathematics 03 : Identities || Question Solving | 1h:53m
+19. Basic Mathematics 02 : Number System || Identities || Question Solving || Rescheduled @06:15 PM | 1h:46m
+20. Basic Mathematics 01 : General Talks and Guidance || Do's and Don'ts || Number System || Identities || NO DPP | 1h:52m
+
+1. Sets 06 : Practice Problems || Inequality Problems || Question Practice | 1h:46m
+2. Sets 05 : Practical Problems || Venn Diagram for Three Sets || Question Practice || Rescheduled @06:15 PM | 1h:59m
+3. Sets 04 : Venn Diagram || Question Practice || Rescheduled @ 06:15 PM | 1h:56m
+4. Sets 03 : Power Set || Venn Diagram || Question Practice | 1h:57m
+5. Sets 02 : Types of Sets || Subsets and Power Set || Question Practice | 2h:8m
+6. Sets 01 : Introduction to Sets || Representation of Sets || Types of Sets || Question Practice || NO DPP | 1h:54m
+
+1. Trigonometric Functions 13 : Trigonometric Series || Graph of Trigonometric Functions || Question Practice || NO DPP | 2h:16m
+2. Trigonometric Functions 12 : Trigonometric Series || Graph of Trigonometric Functions || Question Practice | 2h:3m
+3. Trigonometric Functions 11 : Trigonometric Series || Conditional Identities || Question Practice | 2h:31m
+4. Trigonometric Functions 10 : Values at Different Angles || More Formulas || Question Practice | 2h:2m
+5. Trigonometric Functions 09 : Formulas for Multiple and Submultiple Angles || Question Practice | 1h:43m
+6. Trigonometric Functions 08 : Transformation Formulas || Formulas for Multiple and Submultiple Angles || Question Practice | 1h:42m
+7. Trigonometric Functions 07 : Transformation Formulas || Question Practice | 1h:51m
+8. Trigonometric Functions 06 : Compound Angle Formulas || Transformation Formulas || Quadrants | 1h:55m
+9. Trigonometric Functions 05 : Reduction Formulas || Value of T.F at Larger Angles || Quadrants | 1h:48m
+10. Trigonometric Functions 04 : Reduction Formula || Question || NO DPP | 2h:3m
+11. Trigonometric Functions 03 : More Questions || Angles || Quadrants | 1h:44m
+12. Trigonometric Functions 02 : Class - X Concepts || Question Practice (Part 2) | 1h:52m
+13. Trigonometric Functions 01 : Class - X Concepts || Question Practice || NO DPP | 1h:45m
+
+1. Trigonometric Equation 08 : Graphically Solving T.E || Trigonometric Inequalities || Question Practice | 2h:1m
+2. Trigonometric Equation 07 : Solving Different Types of Equations || Question Practice (Part 03) | 2h:24m
+3. Trigonometric Equation 06 : Solving Different Types of Equations || Question Practice (Part 02) || Recorded | 1h:42m
+4. Trigonometric Equation 05 : Solving Different Types of Equations || Question Practice | 2h:8m
+5. Trigonometric Equation 04 : Basic of Trigonometric Equations || General Solution || Question Practice || NO DPP | 2h:23m
+6. Trigonometric Equation 03 : Basics of Trigonometric Equations || General Solution || Question Practice | 2h:10m
+7. Trigonometric Equation 02 : Range of Trigonometric Functions || Question Practice || NO DPP | 2h:22m
+8. Trigonometric Equation 01 : Graph of Trigonometric Functions || Range of Trigonometric Functions || Question Practice || NO DPP | 2h:9m
+
+1. Quadratic Equations 14 : Second Degree Equation in Two Variables || Equation Reducible to Quadratic || Questions on Polynomials || Question Practice || NO DPP || Extra Lecture || Recorded | 2h:27m
+2. Quadratic Equations 13 : Transformation of Equation || Equation Reducible to Quadratic || Second degree Equation in two variables || Question Practice | 2h:1m
+3. Quadratic Equations 12 : Theory of Higher Degree Equation || Transformation of Equation || Question Practice | 1h:56m
+4. Quadratic Equations 11 : Location of roots || Theory of Higher Degree Equation || Question Practice | 1h:55m
+5. Quadratic Equations 10 : Location of Roots || Question Practice | 2h:21m
+6. Quadratic Equations 09 : Common Root Condition || Question Practice | 1h:57m
+7. Quadratic Equations 08 : Range of Quadratic || Common Root Condition || Question Practice | 1h:53m
+8. Quadratic Equations 07 : Range of Quadratic || Question Practice | 1h:56m
+9. Quadratic Equations 06 : Graph of Quadratic || Question Practice | 1h:59m
+10. Quadratic Equations 05 : Nature of Roots || Graph of Quadratic || Question Practice | 1h:56m
+11. Quadratic Equations 04 : Newtons Formula || Nature of Roots || Question Practice | 1h:55m
+12. Quadratic Equations 03 : Sum Product and Difference of Roots || Symmetric Functions of Roots || Newtons Formula || Question Practice (Part 02) | 2h:6m
+13. Quadratic Equations 02 : Sum Product and Difference of Roots || Symmetric Functions of Roots || Newtons Formula || Question Practice | 1h:59m
+14. Quadratic Equations 01 : Identities || Basic of Quadratic Equations || Question Practice || NO DPP | 1h:58m
+
+1. Sequence and Series 12 : Exponential and Log Series || Question Practice | 2h:3m
+2. Sequence and Series 11 : AM-GM-HM Inequality || Exponential and log Series || Question Practice | 2h:26m
+3. Sequence and Series 10 : Miscellaneous Series || Telescopic Method of Difference (TMOD) || Question Practice | 2h:30m
+4. Sequence and Series 09 : Telescopic Method of Difference (TMOD) || Question Practice | 1h:59m
+5. Sequence and Series 08 : Miscellaneous Sequences || Telescopic Method of Difference || Question Practice | 2h:29m
+6. Sequence and Series 07 : Properties of Sigma || Miscellaneous Sequences || Question Practice || Rescheduled @06:30 PM | 2h:23m
+7. Sequence and Series 06 : Arithmetic Geometric Progression (A.G.P.) || Properties of Sigma || Question Practice | 1h:51m
+8. Sequence and Series 05 : Harmonic Progression (H.P) || Means || Question Practice | 2h:8m
+9. Sequence and Series 04 : Special Types of G.P. || Properties of G.P. || Question Practice || Recorded | 2h:2m
+10. Sequence and Series 03 : Common Terms || Geometric Progression (G.P) || Question Practice || Rescheduled @ 4:15 PM | 1h:44m
+11. Sequence and Series 02 : Questions on AP || Common Terms | 1h:57m
+12. Sequence and Series 01 : Introduction || Arithmetic Progression (A.P) || Question Practice || NO DPP | 2h:12m
+
+1. Permutations and Combinations 12 : Circular Permutation || Derangement || Principle of Inclusion and Exclusion (PIE) || Question Practice || Recorded || Rescheduled @05:15 PM | 1h:51m
+2. Permutations and Combinations 11 : Distribution of Identical Objects || Circular Permutation || Question Practice | 2h:26m
+3. Permutations and Combinations 10 : Division and Distribution || Question Practice || Rescheduled @03:30 PM | 2h:24m
+4. Permutations and Combinations 09 : Selection out of things not all different || Divisor Problems || Question Practice (Part 02) | 2h:8m
+5. Permutations and Combinations 08 : Selection out of things not all different || Divisor Problems || Question Practice | 2h:6m
+6. Permutations and Combinations 07 : Rank of a Word in Dictionary || Selection out of things not all Different || Question Practice | 2h:16m
+7. Permutations and Combinations 06 : Arrangement of things not all Different || Rank of a Word in Dictionary || Question Practice | 2h:34m
+8. Permutations and Combinations 05 : Geometrical Uses of nCr || Tie and Gap Method || Arrangement of things not all Different | 2h:17m
+9. Permutations and Combinations 04 : Restricted Selection || Uses of nCr || Question Practice || NO DPP || Rescheduled @04:15 PM | 1h:48m
+10. Permutations and Combinations 03 : Formation of Words || Permutations Formula || Question Practice | 2h:27m
+11. Permutations and Combinations 02 : Formation of Numbers || Formation of Words || Question Practice | 2h:10m
+12. Permutations and Combinations 01 : Graphical Transformations || Fundamental Principle of Counting || Question Practice || NO DPP | 2h:4m
+
+1. Binomial theorem 11 : Finding last Digits || Integral and Fractional Part || Binomial Theorem for any Index || Question Practice | 1h:53m
+2. Binomial theorem 10 : Application of Binomial Theorem || Finding Remainder || Finding last Digits || Integral and Fractional Part | 1h:53m
+3. Binomial theorem 09 : Double Sigma Problems || Multinomial Theorem || Question Practice || Extra Lecture | 3h:17m
+4. Binomial theorem 08 : Different Types of Binomial Series || Double Sigma Problems || Question Practice (Part 02) || Rescheduled @03:30 PM | 2h:29m
+5. Binomial theorem 07 : Different Types of Binomial Series || Double Sigma Problems || Question Practice || Rescheduled @03:30 PM | 2h:27m
+6. Binomial theorem 06 : Properties of Binomial Coefficients || Question Practice | 2h:34m
+7. Binomial theorem 05 : Numerically Greatest Term || Properties of Binomial Coefficients || Question Practice | 2h:12m
+8. Binomial theorem 04 : Counting Rational and Irrational Terms || Questions Based on Coefficients || Numerically Greatest Term || Rescheduled @03:30 PM || Recorded | 1h:59m
+9. Binomial theorem 03 : Different types of Questions | 2h:6m
+10. Binomial theorem 02 : Pascal’s Triangle || Binomial Expansion || Important Points to Note || NO DPP | 2h:3m
+11. Binomial theorem 01 : Principle of Inclusion and Exclusion (PIE) || De-Arrangement || Exponent of Prime Number in n! || Introduction to Binomial Theorem || NO DPP | 2h:34m
+
+1. Straight Lines 13 : Family of lines || Pair of Straight Lines || Question Practice || NO DPP || Rescheduled @04:15 PM | 1h:47m
+2. Straight Lines 12 : Shifting of Axes and Rotation of Axes || Family of Lines || Question Practice || NO DPP || Rescheduled @03:30 PM | 2h:27m
+3. Straight Lines 11 : Concurrency || Angle Bisector || Question Practice | 2h:36m
+4. Straight Lines 10 : Optics Problems || Concurrency || Question Practice | 1h:56m
+5. Straight Lines 09 : Position of Point w.r.to Line || Image and Foot of Perpendicular || Question Practice || NO DPP || Rescheduled @03:30 PM | 2h:31m
+6. Straight Lines 08 : Perpendicular Distance of a Point from Line || Question Practice || Rescheduled @03:30 PM | 2h:26m
+7. Straight Lines 07 : Parametric Equation of Line || Angle between Lines || Question Practice | 2h:5m
+8. Straight Lines 06 : Slope of line || Equation of Line || Question Practice | 1h:55m
+9. Straight Lines 05 : Geometrical Results || Equation of Locus || Equation of Line || Question Practice || NO DPP | 2h:10m
+10. Straight Lines 04 : Information About Triangle || Four Centres of Triangle || Question Practice (Part 02) | 2h:14m
+11. Straight Lines 03 : Information about Triangle || Four Centres of Triangle || Question Practice || Rescheduled @4:30 PM | 1h:37m
+12. Straight Lines 02 : Basic of Coordinate Geometry || Area of Triangle || Area of Polygon || Question Practice | 2h:2m
+13. Straight Lines 01 : Application of Multinomial Theorem || Basics of Coordinate Geometry || Question Practice || NO DPP | 2h:1m
+
+1. Circles 10 : Radical Axis and Radical Centre || Pole and Polar || Question Practice || Recorded | 1h:57m
+2. Circles 09 : Family of Circles || Radical Axis || Question Practice | 2h:17m
+3. Circles 08 : Length of TCT and DCT || Angle of Intersection of Two Circles || Orthogonal Circles || Question Practice || Reschedule @ 04:15 PM | 1h:46m
+4. Circles 07 : Most Important Diagram || Story of Two Circles || Question Practice || Rescheduled @03:30 PM | 2h:24m
+5. Circles 06 : Chord of Contact || Chord with given Midpoint || Pair of Tangents || Question Practice | 2h:17m
+6. Circles 05 : Equation of Tangent and Normal || Question Practice | 2h:14m
+7. Circles 04 : Position of Point w.r.to Circle || Length of Tangent || Line and Circle || Question Practice || Rescheduled @03:30 PM | 2h:19m
+8. Circles 03 : Parametric Form of Circle || Intercept Made by Circle || Question Practice || Rescheduled @03:30 PM | 2h:27m
+9. Circles 02 : Diametrical Form of Circle || Parametric Form of Circle || Intercept Made by Circle || Question Practice || NO DPP | 2h:12m
+10. Circles 01 : Pair of Straight Lines || Homogenisation || Basics of Circles || Question Practice || NO DPP | 2h:3m1. Parabola 09 : Three Important Terms || Diameter || Properties of Parabola || Question Practice | 2h:26m
+2. Parabola 08 : Shortest Distance Between two Curves || Three Important Terms || Diameter || Question Practice | 2h:15m
+3. Parabola 07 : Equation of Normal || Co-Normal Points || Question Practice || Rescheduled @03:00 PM | 2h:56m
+4. Parabola 06 : Common Tangent || Equation of Normal || Question Practice | 2h:25m
+5. Parabola 05 : Position of Point w.r.to Parabola || Line and Parabola || Equation of Tangent || Question Practice | 2h:9m
+6. Parabola 04 : Focal Chord || Properties of Focal Chord || Question Practice || Extra Lecture | 2h:39m
+7. Parabola 03 : Shifted Parabola || Question Practice || NO DPP | 2h:20m
+8. Parabola 02 : Standard Parabola || Important Terminology || Question Practice | 2h:20m
+9. Parabola 01 : Pole and Polar || Story of Conic || Introduction to Parabola || Question Practice || NO DPP || Rescheduled @03:45 PM | 2h:18m
+
+1. Ellipse 06 : Diameter and Conjugate Diameter || Properties of Ellipse || Question Practice | 2h:22m
+2. Ellipse 05 : Questions on Normal || Four Important Equations || Diameter and Conjugate Diameter || Question Practice | 2h:21m
+3. Ellipse 04 : Question on Tangent || Normal || Question Practice | 2h:32m
+4. Ellipse 03 : Focal Directrix Property || Second Definition of Ellipse || Auxiliary Circle and Eccentric Angle || Question Practice | 2h:27m
+5. Ellipse 02 : Standard Ellipse || Question Practice || Rescheduled @03:40 PM | 2h:11m
+6. Ellipse 01 : Properties of Parabola || Basics of Ellipse || Standard Ellipse || Question Practice || NO DPP || Rescheduled @04:15 PM | 1h:44m
+
+1. Hyperbola 05 : Standard Rectangular Hyperbola || Properties of H.B || Question Practice | 2h:40m
+2. Hyperbola 04 : Focal Chord || Four Important Terms || Asymptotes and It's Properties || Question Practice || NO DPP || Extra Lecture || Recorded | 2h:31m
+3. Hyperbola 03 : Line and Hyperbola || Tangent || Normal || Question Practice || NO DPP | 2h:29m
+4. Hyperbola 02 : Questions on Standard H.B || Second Definition of H.B || Auxiliary Circle and Parametric Equation || Question Practice || Rescheduled @03:00 PM | 2h:54m
+5. Hyperbola 01 : Introduction to Hyperbola || Standard Hyperbola || Conjugate Hyperbola || Question Practice || NO DPP | 2h:27m
+
+1. Complex Numbers 10 : Locus Based on Argument || Equation of Locus || Question Practice || Rescheduled @03:15 PM | 2h:49m
+2. Complex Numbers 09 : Complex Numbers as Vectors || Locus Based on Argument || Equation of Locus || Question Practice | 2h:30m
+3. Complex Numbers 08 : Geometry of Complex Numbers || Locus Based on Modulus || Complex Numbers as Vectors || Question Practice | 2h:43m
+4. Complex Numbers 07 : Questions on nth Root of Unity || Geometry of Complex Numbers || Question Practice || Recorded | 2h
+5. Complex Numbers 06 : Cube Root of Unity || nth Root of Unity || Question Practice || Rescheduled @03:15 PM | 2h:45m
+6. Complex Numbers 05 : Log of Complex Number || Demoivre's Theorem || Cube Root of Unity || Question Practice | 2h:9m
+7. Complex Numbers 04 : Different forms of Complex Number || Log of Complex Number || Demoivre's Theorem || Question Practice | 2h:40m
+8. Complex Numbers 03 : Properties of Argument, Modulus and Conjugate || Euler's Identity || Different forms of Complex Number || Question Practice || NO DPP || Extra Lecture || Rescheduled @09:15 AM | 3h
+9. Complex Numbers 02 : Square Root of Complex Number || Representation of Complex Numbers || Properties of Argument, Modulus and Conjugate || Question Practice || Rescheduled @03:15 PM | 2h:46m
+10. Complex Numbers 01 : Powers of Iota || Complex Numbers || Algebra of Complex Numbers || Representation of Complex Numbers || NO DPP | 2h:28m
+
+1. Statistics 03 : Discrete Frequency Distribution || Continuous Frequency Distribution || Question Practice | 3h:37m
+2. Statistics 02 : Mean, Median and Mode || Measure of Dispersion || Variance and Standard Deviation || Question Practice | 2h:59m
+3. Statistics 01 : Straight line and Circle || Mean, Median and Mode || Measure of Dispersion || Variance and Standard Deviation || NO DPP || Rescheduled @02:30 PM | 3h:31m
+
+1. Solution of Triangle 02 : Ex-Centres and Ex-Radii || Regular Polygon || Question Practice || Extra Lecture || Recorded | 1h:23m
+2. Solution of Triangle 01 : Sine Rule, Cosine Rule || Tangent Rule and Projection Formula || Area of Triangle and Half Angle Formula || Question Practice || Recorded | 2h:7m
+
+1. Mole Concept 22 : % labelling of oleum || Questions based on mixtures || Questions based on parallel reactions || NO DPP || Extra Lecture || Recorded | 1h:39m
+2. Mole Concept 21 : Ppm, Ppb || Formality, Strength || % labelling of oleum || POAC || Rescheduled @06:15 PM | 1h:52m
+3. Mole Concept 20 : Molarity || Molality || NO DPP || Recorded || Rescheduled @06:10 PM | 1h:7m
+4. Mole Concept 19 : Mole Fraction (X) || Molarity (M) | 1h:47m
+5. Mole Concept 18 : Questions based on % purity || Concentration terms || Percentage || NO DPP || Rescheduled @04:10 PM | 1h:41m
+6. Mole Concept 17 : Limiting Reagent || Questions based on % yield || Questions based on sequential reactions || Questions based on % purity | 1h:54m
+7. Mole Concept 16 : Stoichiometry and stoichiometric calculations || Contraction in volume || Limiting Reagent | 1h:46m
+8. Mole Concept 15 : Balancing of a chemical reaction || Stoichiometry and stoichiometric calculations | 1h:54m
+9. Mole Concept 14 : Empirical and Molecular formula || Balancing of a chemical reaction || Stoichiometry and stoichiometric calculations | 1h:52m
+10. Mole Concept 13 : Mole concept || Percentage Composition || Concepts related to density || NO DPP | 1h:49m
+11. Mole Concept 12 : Homework Discussion || Mole Concept || Percentage Composition | 1h:47m
+12. Mole Concept 11 : Homework Discussion || Mole Concept | 1h:54m
+13. Mole Concept 10 : Homework Discussion || Relative atomic mass || Relative molecular mass || Formula mass || Mole concept | 1h:53m
+14. Mole Concept 09 : Relative Atomic Mass (RAM) || Average Atomic Mass (AAM) || NO DPP || Rescheduled @ 06:05 PM | 1h:41m
+15. Mole Concept 08 : Homework Discussion || Gay Lussac's law of gaseous volume || Avogadro's Law || Law of reciprocal proportion || Relative atomic mass | 1h:48m
+16. Mole Concept 07 : Laws of chemical combinations || Law of mass conservation || Law of definite proportion || Law of multiple proportion || Gay Lussac's law of gaseous volume | 1h:50m
+17. Mole Concept 06 : Homework Discussion || Atoms and Molecules || Ions and formula of a compound || Dalton's atomic theory || Laws of chemical combinations || NO DPP | 1h:47m
+18. Mole Concept 05 : Homework Discussion || Significant Figures || Rounding Off || Precision and Accuracy || Atoms and Molecules | 1h:47m
+19. Mole Concept 04 : Homework Discussion || Scientific Notation || Significant Figures || Rounding off || NO DPP || Rescheduled @04:15 PM | 1h:34m
+20. Mole Concept 03 : Homework Discussion || Properties and their measurement || Physical quantities and units || Mass and weight, Volume, Temperature, Density | 1h:29m
+
+1. Structure of Atom 16 : Filling of atomic orbitals || Electronic configuration | 1h:56m
+2. Structure of Atom 15 : Homework Discussion || Concept of Nodes || Rescheduled @ 04:05 PM | 1h:46m
+3. Structure of Atom 14 : Quantum numbers || Energy of atomic orbitals || Concept of nodes | 2h:8m
+4. Structure of Atom 13 : Heisenberg's uncertainty principle || Quantum mechanical model || Quantum numbers || NO DPP | 2h:15m
+5. Structure of Atom 12 : Dual nature of matter || Heisenberg's uncertainty principle | 1h:52m
+6. Structure of Atom 11 : Bohr's Atomic Model || Dual Nature of Matter || NO DPP || Rescheduled @06:15 PM | 1h:51m
+7. Structure of Atom 10 : Bohr's Atomic Model | 1h:54m
+8. Structure of Atom 09 : Black Body Radiations || Bohr's Atomic Model | 2h:2m
+9. Structure of Atom 08 : Line Spectrum || Hydrogen Spectrum || NO DPP || Extra Lecture || Recorded | 56m
+10. Structure of Atom 07 : Photoelectric Effect || What is Spectrum | 1h:51m
+11. Structure of Atom 06 : Electromagnetic Radiations || Particle Nature of Electromagnetic Radiations || Planck's Quantum Theory || Photoelectric Effect | 1h:49m
+12. Structure of Atom 05 : Waves and their characteristics || Electromagnetic Radiations || Particle nature of Electromagnetic Radiations || NO DPP || Rescheduled @03:45 PM | 1h:3m
+13. Structure of Atom 04 : Rutherford Atomic models || Dual Nature of EM radiations || Waves and their characteristics | 2h:6m
+14. Structure of Atom 03 : Home work discussion || Atomic models || Thomson Atomic models || Rutherford Atomic models || NO DPP | 1h:51m
+15. Structure of Atom 02 : Discovery of Electron || Discovery of Proton || Discovery of Neutron | 1h:43m
+16. Structure of Atom 01 : Introduction || Basic Terms || Discovery of Electron || NO DPP | 1h:48m
+
+1. State of matter 09 : Compressibility Factor || Liquefaction of Gases || NO DPP | 1h:47m
+2. State of matter 08 : Van der waal's Equation || Compressibility Factor | 1h:47m
+3. State of matter 07 : Kinetic Energy and Molecular Speeds || Maxwell-Boltzman Distribution of Molecular Speeds || Real Gas | 1h:58m
+4. State of matter 06 : Questions on Containers || Concepts of Connect Containers || Kinetic Theory of Gases || Kinetic Energy and Molecular Speeds || NO DPP | 1h:46m
+5. State of matter 05 : Dalton's law of partial pressure || Graham's law of Diffusion/Effusion | 1h:46m
+6. State of matter 04 : Ideal gas equation || Density of gas || Payload of a balloon || Dalton's law of partial pressure | 1h:47m
+7. State of matter 03 : The Gas Laws || Ideal Gas Equation | 1h:47m
+8. State of matter 02 : Measurable Properties of Gases || The Gas Laws | 1h:46m
+9. State of matter 01 : Introduction || Thermal Energy and Intermolecular Forces || Measurable Properties of Gases || NO DPP | 1h:48m
+
+1. Thermodynamics 13 : Gibb's Energy || 3rd law of Thermodynamics || NO DPP || Extra Lecture || Recorded | 56m
+2. Thermodynamics 12 : Entropy Change in Phase Transformation || Entropy Change for an Ideal Gas || Entropy Change in Different Process || Gibb's Energy || Rescheduled @06:30 PM | 2h:22m
+3. Thermodynamics 11 : Spontaneity || Entropy || 2nd law of Thermodynamics || NO DPP | 1h:45m
+4. Thermodynamics 10 : Enthalpy of solution and dilution || Lattice enthalpy, enthalpy of transition || Enthalpy of neutralisation | 1h:47m
+5. Thermodynamics 09 : Enthalpy of Combustion || Enthalpy of Atomisation and Bond Enthalpy || Enthalpy of Hydration and Enthalpy of Solution | 1h:45m
+6. Thermodynamics 08 : Enthalpy of Reaction || Enthalpy Change in Phase Transformation || Enthalpy of Formation and Combustion | 1h:56m
+7. Thermodynamics 07 : Work done in Cyclic Process || Calorimetry || Enthalpy of Reaction | 1h:56m
+8. Thermodynamics 06 : Work done in Adiabatic and Isothermal Process || Polytropic Process || NO DPP || Extra Lecture || Recorded | 1h:4m
+9. Thermodynamics 05 : Calculation of Work | 1h:45m
+10. Thermodynamics 04 : Enthalpy || Calculation of Work | 1h:45m
+11. Thermodynamics 03 : Internal energy and FLOT || Degree of Freedom || Enthalpy (H) | 2h:4m
+12. Thermodynamics 02 : Thermodynamic process || Thermodynamic Equilibrium || Modes of energy exchange || Heat Capacity | 1h:52m
+13. Thermodynamics 01 : Introduction || System and Surrounding || Extensive and Intensive Properties || Thermodynamic Process || NO DPP | 1h:47m
+
+1. Redox Reaction 05 : Law of Equivalence || Titrations | 1h:59m
+2. Redox Reaction 04 : N-Factor Calculation in Redox Reaction || law of Equivalence | 2h:5m
+3. Redox Reaction 03 : Normality || Equivalent Weight || N-Factor Calculation || NO DPP || Extra Lecture || Recorded | 2h
+4. Redox Reaction 02 : Types of Redox Reactions || Special Cases of Oxidation Number | 1h:53m
+5. Redox Reaction 01 : Introduction || Classical Concept || Electronic Concept || Oxidation Number || Rules for Oxidation Number || NO DPP | 2h:8m
+
+1. Chemical Equilibrium 07 : Vapour density and degree of dissociation || Simultaneous equilibria || Acids and bases || NO DPP || Recorded || Rescheduled @11:30 AM | 44m
+2. Chemical Equilibrium 06 : Gibb's Energy and Equilibrium Constant || Factors Affecting Equilibria | 2h:4m
+3. Chemical Equilibrium 05 : Effect of Temperature on Equilibrium Constant || Applications of Equilibrium Constant || Rescheduled @03:30 PM | 2h:13m
+4. Chemical Equilibrium 04 : Expression of Equilibrium Constant || Degree of Dissociation || Characteristics of Equilibrium Constant || Effect of Temperature on Equilibrium Constant | 1h:45m
+5. Chemical Equilibrium 03 : Chemical Equilibrium || Equilibrium Constant || Kpr Kc | 1h:34m
+6. Chemical Equilibrium 02 : Concept of Equilibrium || Physical Equilibrium || Chemical Equilibrium || NO DPP | 2h:1m
+7. Chemical Equilibrium 01 : Titrations || Balancing of redox reactions || Concept of equilibrium || NO DPP || Rescheduled @09:00 PM || Recorded | 1h:18m
+
+1. Ionic Equilibrium 07 : Amphiprotic salts || PH calculation || Concept of indicator || Effect of hydrolysis on solubility || NO DPP || Extra Lecture || Recorded | 2h:10m
+2. Ionic Equilibrium 06 : Simultaneous Solubility || Condition for Precipitation || Complex Formation Effect on Solubility || Acids and Bases | 1h:55m
+3. Ionic Equilibrium 05 : Buffer Solutions || Solubility Product || Ksp and Common ion Effect on Solubility || Ionic Product and Selective Precipitation || NO DPP || Extra Lecture || Rescheduled @09:35 AM | 3h:6m
+4. Ionic Equilibrium 04 : PH of Polybasic Acids and Polyacidic Bases || Salt Hydrolysis || Buffer Solutions || Rescheduled @04:00 PM | 3h:27m
+5. Ionic Equilibrium 03 : PH of Weak Acids and Weak Bases || Common ion Effect || PH of Mixture of Weak Acids and Weak Bases | 2h:8m
+6. Ionic Equilibrium 02 : PH Scale || PH of Strong Acids and Strong Bases || NO DPP || Recorded || Rescheduled @11:00 AM | 1h:14m
+7. Ionic Equilibrium 01 : Factors Affecting Equilibria || Ionic Equilibrium || Ionic Product of Water || PH Scale || NO DPP | 1h:58m
+
+1. Periodic Table 14 : Oxidation State || Oxides | 2h:6m
+2. Periodic Table 13 : Questions Practice || Electronegativity | 1h:51m
+3. Periodic Table 12 : Electron gain Enthalpy (Part 2) | 1h:44m
+4. Periodic Table 11 : Electron gain Enthalpy || NO DPP | 1h:40m
+5. Periodic Table 10 : Ionisation Energy (Part 2) | 1h:38m
+6. Periodic Table 09 : Ionisation Energy | 1h:37m
+7. Periodic Table 08 : Ionic Size || Isoelectronic Species | 1h:38m
+8. Periodic Table 07 : Effective Nuclear Charge and Penetration Effect || Atomic Size || NO DPP | 1h:36m
+9. Periodic Table 06 : Home Work || Effective Nuclear Charge | 1h:35m
+10. Periodic Table 05 : Electronic configuration of D block elements || Transition Metals || Metal, Non metal and Metalloids | 1h:43m
+11. Periodic Table 04 : Home work discussion || IUPAC Name of 101 to 118 || Electronic configuration | 1h:37m
+12. Periodic Table 03 : Atomic Number Distribution || NO DPP | 1h:34m
+13. Periodic Table 02 : Mnemonics to remember Periodic table || Aufbau Principle and Periodic Table || NO DPP | 1h:42m
+14. Periodic Table 01 : Learning Approach to IOC || Mnemonics to remember Periodic Table || Introduction to Modern Periodic table || NO DPP | 1h:33m
+
+1. Chemical Bonding 25 : Hydrogen Bonding and Back Bonding || NO DPP | 2h:13m
+2. Chemical Bonding 24 : Intermolecular FOA | 1h:51m
+3. Chemical Bonding 23 : Hydration Energy and Solubility | 1h:50m
+4. Chemical Bonding 22 : Ionic Bonding (Part 02) || NO DPP | 1h:54m
+5. Chemical Bonding 21 : Ionic Bonding || NO DPP | 1h:58m
+6. Chemical Bonding 20 : Questions Practice and Resonance | 2h:7m
+7. Chemical Bonding 19 : MOT (Part 02) || NO DPP | 2h
+8. Chemical Bonding 18 : MOT || NO DPP | 2h:21m
+9. Chemical Bonding 17 : Lewis Basicity of PH3 vs NH3 || Questions Practice | 1h:49m
+10. Chemical Bonding 16 : Bond Dissociation Energy || NO DPP | 1h:56m
+11. Chemical Bonding 15 : Dipole Moment (Part 02) | 1h:58m
+12. Chemical Bonding 14 : Bond length || Dipole Moment || NO DPP | 1h:33m
+13. Chemical Bonding 13 : Bond Angle || Bond Length | 1h:54m
+14. Chemical Bonding 12 : Type and number of pi bonds || Bond Angle | 1h:56m
+15. Chemical Bonding 11 : Hybridisation (Part 04) | 1h:55m
+16. Chemical Bonding 10 : Hybridisation (Part 03) | 2h:4m
+17. Chemical Bonding 09 : Hybridisation (Part 02) || NO DPP | 1h:49m
+18. Chemical Bonding 08 : Hybridisation | 1h:52m
+19. Chemical Bonding 07 : VSEPR theory (Part 02) | 1h:55m
+20. Chemical Bonding 06 : VSEPR theory || NO DPP | 1h:50m
+
+1. P-block 08 : Silicates | 1h:56m
+2. P-block 07 : Silicate and Silicone | 2h
+3. P-block 06 : Boric Acid and Borax || NO DPP | 2h:13m
+4. P-block 05 : Borazine, Boric Acid | 1h:51m
+5. P-block 04 : Diborane || NO DPP | 1h:55m
+6. P-block 03 : Physical Properties | 1h:45m
+7. P-block 02 : Bridge Bonding || NO DPP | 2h:8m
+8. P-block 01 : Introduction to P block || NO DPP | 1h:49m
+
+1. S-Block 03 : Solvay Process || Anomalous Behavior of Li and Be || (No DPP) || Extra || Recorded | 1h:38m
+2. S-Block 02 : Heating Effect || Reaction with H2, N2, X2 || Recorded || Extra | 1h:29m
+3. S-Block 01 : Oxidation State || NO DPP || Recorded || Extra | 1h:38m
+
+1. Hydrogen : Complete Chapter (One Shot) || Recorded || Extra | 2h:52m
+
+1. Units and Dimension 10 : Application of Dimensional Analysis | 1h:50m
+2. Units and Dimension 09 : To find the relation between Physical Quantities || Unit Conversion | 1h:48m
+3. Units and Dimension 08 : To derive the D.F of Physical Quantity | 1h:46m
+4. Units and Dimension : Home Work Discussion || NO DPP || Extra Lecture || Recorded | 39m
+5. Units and Dimension 07 : Question Practice || NO DPP | 1h:52m
+6. Units and Dimension 06 : Question Practice to find D.F of unknown Physical Quantity || Rescheduled @06:15 PM | 1h:41m
+7. Units and Dimension 05 : Dimensional Formula and Its Correctness (Part 02) || NO DPP | 1h:43m
+8. Units and Dimension 04 : Dimensional Formula and Its Correctness | 1h:49m
+9. Units and Dimension 03 : Dimension Formula of different phy. quant. || NO DPP | 1h:46m
+10. Units and Dimension 02 : Unit and System of units || Dimension and Dimension Formula || NO DPP | 1h:48m
+11. Units and Dimension 01 : Introduction to Physics and Unit || Physical Quantities || NO DPP | 1h:48m
+
+1. Basic Maths 03 : Approximation || NO DPP | 1h:44m
+2. Basic Maths 02 : Basic Trigonometric Ratio (Part 02) || NO DPP | 1h:52m
+3. Basic Maths 01 : Basic Trigonometric Ratio || NO DPP | 1h:44m
+
+1. Vectors 14 : Component of one vector perpendicular to another vector || Cross Product || Question Practice || NO DPP || Extra Lecture || Rescheduled @04:30 PM | 2h:13m
+2. Vectors 13 : Dot Product || Component of one vector along another vector || Question Practice | 1h:55m
+3. Vectors 12 : Direction Cosine || NO DPP | 1h:45m
+4. Vectors 11 : Component of a Vector and Question Practice || NO DPP | 1h:53m
+5. Vectors 10 : Unit Vector Application || Component of Vector || NO DPP | 1h:47m
+6. Vectors 09 : Addition Subtraction of Vector || Unit Vector || NO DPP | 1h:33m
+7. Vectors 08 : Position Vector || Magnitude of a Vector || Extra Lecture || NO DPP || Rescheduled @04:45 PM | 1h:30m
+8. Vectors 07 : Unit Vector || Position Vector || NO DPP || Rescheduled @03:45 PM | 1h:29m
+9. Vectors 06 : Polygon Law || Addition/Subtraction of Vector || Rescheduled @04:10 PM | 1h:42m
+10. Vectors 05 : Question Practice || NO DPP | 1h:51m
+11. Vectors 04 : J.A 2025 Paper Overview || Question Practice on resultant of two vector || NO DPP || Rescheduled @06:15 PM | 1h:48m
+12. Vectors 03 : Addition of two vector || NO DPP || Rescheduled @07:00 PM | 1h:29m
+13. Vectors 02 : Parallel Shifting of Vector || Angle between two vector || Triangle law of vector Addition | 1h:52m
+14. Vectors 01 : Representation of Vector || Types of Vectors || NO DPP | 1h:51m
+1. Motion in a Straight Line 15 : Question Practice || NO DPP | 2h:10m
+2. Motion in a Straight Line 14 : Question Practice || Equation of Motion Based Questions | 2h:28m
+3. Motion in a Straight Line 13 (Part 02) : Question Practice on v, a, x | 1h:19m
+4. Motion in a Straight Line 13 : Application of Graph || NO DPP | 1h:59m
+5. Motion in a Straight Line 12 (Part 02) : Definite Integration || NO DPP | 1h:22m
+6. Motion in a Straight Line 12 : Integration Question Practice and Definite Integration || NO DPP | 1h:36m
+7. Motion in a Straight Line 11 : Integration | 1h:35m
+8. Motion in a Straight Line 10 : Graph || NO DPP || Rescheduled @03:30 PM | 2h:4m
+9. Motion in a Straight Line 09 : Question Practice || Acceleration, Average Acceleration, Instantaneous Acceleration | 1h:33m
+10. Motion in a Straight Line 08 : Graph and Question Practice || NO DPP | 1h:35m
+11. Motion in a Straight Line 07 : Differentiation || Graph || NO DPP | 1h:35m
+12. Motion in a Straight Line 06 : Chain Rule and Division Rule of Differentiation || NO DPP | 1h:37m
+13. Motion in a Straight Line 05 : Differentiation | 1h:39m
+14. Motion in a Straight Line 04 : Idea of slope, Straight Line and Differentiation || NO DPP || Rescheduled @03:50 PM | 1h:48m
+15. Motion in a Straight Line 03 : Distance, Displacement || Average Speed, Average velocity (Part 2) || NO DPP || Rescheduled @03:50 PM | 1h:49m
+16. Motion in a Straight Line 02 : Distance, Displacement || Average Speed, Average velocity || NO DPP || Rescheduled @03:50 PM | 1h:42m
+17. Motion in a Straight Line 01 : Distance || Displacement || NO DPP | 1h:36m
+
+
+1. Errors and Measurements 03 : Revision Last lecture || % error || Question Practice || NO DPP || Extra Lecture || Recorded | 47m
+2. Errors and Measurements 02 : Vernier Caliper and Screw Gauge || NO DPP || Extra Lecture || Recorded | 2h:2m
+3. Errors and Measurements 01 : Significant Figure || Round off, Addition Subtraction || Multiplication and Division || NO DPP || Recorded || Rescheduled @06:28 PM | 1h:39m
+
+1. Irodov Solution 01 : Kinematics || Extra Lecture || Recorded | 1h:30m
+2. Motion in a Plane 13 : Question Practice | 1h:8m
+3. Motion in a Plane 11 : Maxima and Minima || Projectile Motion || NO DPP | 2h:27m
+4. Motion in a Plane 12 : Minimum separation between two moving particle || Collision of two moving particle (Part 02) || Recorded | 2h:6m
+5. Motion in a Plane 10 : Minimum separation between two moving particle || Collision of two moving particle | 2h:13m
+6. Motion in a Plane 09 : Relative Motion (Part 02) || Rescheduled @06:20 PM | 2h:5m
+7. Motion in a Plane 08 : Relative Motion | 2h:3m
+8. Motion in a Plane 07 (Part 02) : Differentiation and Integration based question || Recorded | 1h:20m
+9. Motion in a Plane 07 (Part 01) : Motion on inclined plane || Rescheduled 06:20 PM || NO DPP | 54m
+10. Motion in a Plane 06 : Projectile Motion (Part 02) || NO DPP | 1h:57m
+11. Motion in a Plane 05 : Question Practice on Projectile Motion (Part 02) || NO DPP | 1h:57m
+12. Motion in a Plane 04 : Question Practice on Projectile Motion || NO DPP | 2h:12m
+13. Motion in a Plane 03 : Projectile Motion || NO DPP | 1h:56m
+14. Motion in a Plane : Component of one vector along another vector || NO DPP || Only Video || Extra Lecture || Recorded | 31m
+15. Motion in a Plane 02 : Motion in a Plane || Projectile Motion || NO DPP | 2h:18m
+16. Motion in a Plane 01 : Motion Under Gravity || Motion in a Plane || NO DPP | 2h:13m
+
+1. Laws of Motion 15 : Friction || NO DPP || Rescheduled @06:25 PM | 2h:28m
+2. Laws of Motion 14 : Mini Lecture || NO DPP || Extra Lecture || Recorded | 1h:13m
+3. Laws of Motion 13 : Friction Question Practice || NO DPP | 2h:2m
+4. Laws of Motion 12 : Friction (Static and Kinetic) || NO DPP | 2h:1m
+5. Laws of Motion 11 : Question Practice NLM || Rescheduled @6:20PM | 2h:20m
+6. Laws of Motion 10 : Wedge Constraint and Question Practice || Spring || NO DPP | 2h:15m
+7. Laws of Motion 09 : Constraint Motion | 2h:7m
+8. Laws of Motion 08 : Question Practice || Spring Force | 2h:20m
+9. Laws of Motion 07 : Pseudo Force (Part Two) || NO DPP | 2h:15m
+10. Laws of Motion 06 : Pseudo Force || NO DPP || Extra Lecture || Recorded | 1h:22m
+11. Laws of Motion 05 : Question Practice on F = ma | 2h:16m
+12. Laws of Motion 04 : Question Practice on Equilibrium based Question || F = ma (Based Question) | 2h:10m
+13. Laws of Motion 03 : Pulley System || NO DPP | 2h:12m
+14. Laws of Motion 02 : Mg, N,T Force || FBD || NO DPP | 2h:12m
+15. Laws of Motion 01 : Inertia, Force || Introduction to NLM || NO DPP || Rescheduled @06:35 PM | 2h:8m
+
+1. Circular Motion 06 : Angular Velocity || Revision Circular Motion | 2h:19m
+2. Circular Motion 05 : Circular Motion Dynamics || Banking of Road || ROC | 2h:18m
+3. Circular Motion 04 : Revision || NO DPP || Only Video | 54m
+4. Circular Motion 03 : Question Practice || NO DPP || Extra Lecture || Recorded | 1h:51m
+5. Circular Motion 02 : Angular Velocity || Angular Displacement || Angular Acceleration || NO DPP || Rescheduled @03:15 PM | 1h:54m
+6. Circular Motion 01 : Friction Question Discussion (PYQ + Language Problems) || Circular Motion (Idea) || Tangential Acceleration and Normal Acceleration || NO DPP | 2h:3m
+
+1. Work, Power, Energy 14 : Power || NO DPP || Extra Lecture || Recorded | 53m
+2. Work, Power, Energy 13 : M.E.C || Power (Introduction) || Rescheduled @4:10 PM | 2h:5m
+3. Work, Power, Energy 12 : Potential Energy | 2h:3m
+4. Work, Power, Energy 11 : Potential Energy || Conservative Force and Non Conservative Force || NO DPP | 2h:10m
+5. Work, Power, Energy 10 : Verticle Circular Motion (Part 02) || NO DPP | 2h:2m
+6. Work, Power, Energy 09 : Verticle Circular Motion | 2h:4m
+7. Work, Power, Energy 08 : W.E.T || Verticle Circular Motion || NO DPP || Rescheduled @06:22 PM | 2h:10m
+8. Work, Power, Energy 07 : W.E.T (Part 03) | 2h:19m
+9. Work, Power, Energy 06 : W.E.T (Part 02) || NO DPP | 2h:4m
+10. Work, Power, Energy 05 : W.E.T | 2h:2m
+11. Work, Power, Energy 04 : Work Energy Theorem || NO DPP | 2h:11m
+12. Work, Power, Energy 03 : Work done by Variable Force || Work Energy Theorem | 2h:6m
+13. Work, Power, Energy 02 : Work done by Gravity || Work done by Variable Force || Work done by Spring Force || No DPP | 2h:10m
+14. Work, Power, Energy 01 : Work done by Constant Force || NO DPP | 2h:6m
+
+1. Centre of Mass : Homework Discussion (Part 02) || Extra Lecture || Recorded | 47m
+2. Centre of Mass 14 : COM Frame || Variable Mass System || Rocket Propulsion || NO DPP || Recorded || Rescheduled @03:30 PM | 1h:44m
+3. Centre of Mass : Homework Discussion || Extra Lecture || Recorded | 14m
+4. Centre of Mass 13 : Question Practice | 2h:31m
+5. Centre of Mass 12 : COM Question Practice (Part 02) || Extra Lecture | 2h:46m
+6. Centre of Mass 11 : COM Question Practice | 2h:9m
+7. Centre of Mass 10 : Question Practice on Momentum Conservation (Part 02) || NO DPP | 2h:34m
+8. Centre of Mass 09 : Question Practice on Momentum Conservation | 2h:17m
+9. Centre of Mass 08 : Collision and Impulse || NO DPP | 2h:39m
+10. Centre of Mass 07 : Oblique Collision || NO DPP | 2h:35m
+11. Centre of Mass 06 : Collision (Part 02) | 2h:11m
+12. Centre of Mass 05 : Collision | 2h
+13. Centre of Mass 04 : Momentum Conservation || Collision | 2h:17m
+14. Centre of Mass 03 : Location of COM (Part 03) | 2h:14m
+15. Centre of Mass 02 : Location of COM (Part 02) || NO DPP | 2h:13m
+16. Centre of Mass 01 : Location of COM || NO DPP || Rescheduled @03:45 PM | 2h:19m
+
+1. Thermal Properties of Matter 11 : Radiation Question Practice || COM | 2h:5m
+2. Thermal Properties of Matter 10 : Radiation, Emissive Power || Spectral Emissive Power || Wein Displacement law | 2h:19m
+3. Thermal Properties of Matter 09 : Radiation || Rescheduled @06:45 PM | 1h:27m
+4. Thermal Properties of Matter 08 : Question Practice on Thermal Expansion | 2h:3m
+5. Thermal Properties of Matter 07 : Thermal Expansion (Part 02) || NO DPP | 2h:4m
+6. Thermal Properties of Matter : Error Part (Mini Lecture) || Recorded || Extra Lecture || Only Video | 16m
+7. Thermal Properties of Matter 06 : Thermal Expansion || NO DPP | 2h:6m
+8. Thermal Properties of Matter 05 : Rod in Parallel and Series || Question Practice || Thermal Resistance in Various Case || NO DPP || Recorded | 1h:57m
+9. Thermal Properties of Matter 04 : Heat Transfer (Rod Parallel Series) || C.E Quick Revision || NO DPP || Recorded | 2h:18m
+10. Thermal Properties of Matter 03 : Heat Transfer through Conducting Rod || NO DPP || Extra Lecture || Recorded | 1h:53m
+11. Thermal Properties of Matter 02 : Heating Curve || Icewater Mixture || NO DPP || Extra Lecture || Recorded | 2h:10m
+12. Thermal Properties of Matter 01 : Calorimetry || Specific Heat || Latent Heat, Water Equivalent || Phase Change || NO DPP || Recorded | 2h:8m
+
+1. Mechanical Properties of Solids 02 : Elasticity (Part 02) || No DPP || Extra Lecture || Recorded | 48m
+2. Mechanical Properties of Solids 01 : Elasticity || No DPP || Extra Lecture || Recorded | 2h:2m
+
+1. Rotational Motion : JEE Advanced PYQ Discussion || Recorded || Only Video | 32m
+2. Rotational Motion 20 : Angular Momentum in CRTM || Conservation in Angular Momentum || NO DPP || Extra Lecture || Recorded | 1h:56m
+3. Rotational Motion 19 : Toppling and Question Practice | 2h:12m
+4. Rotational Motion 18 : Rolling (Part 02) | 1h:37m
+5. Rotational Motion 17 : Rolling || NO DPP | 2h:27m
+6. Rotational Motion 16 : CRTM (Rolling) || NO DPP | 2h:2m
+7. Rotational Motion 15 : CRTM | 2h:14m
+8. Rotational Motion 14 : Conservation of Angular Momentum || Angular Impulse || NO DPP | 2h:21m
+9. Rotational Motion 13 : Conservation of Angular Momentum (Part 02) || NO DPP | 2h:18m
+10. Rotational Motion 12 : Conservation of Angular Momentum | 1h:55m
+11. Rotational Motion 11 : Angular Momentum || NO DPP | 2h:16m
+12. Rotational Motion : Homework Discussion (of lec 09) || Extra Lecture || Recorded | 37m
+13. Rotational Motion 10 : Pulley System || Angular Momentum (Introduction) || NO DPP | 2h:19m
+14. Rotational Motion 09 : Equilibrium Question Practice || Fix Axis Rotation Motion (Part 02) | 2h:23m
+15. Rotational Motion 08 : Equilibrium Question Practice || Fix Axis Rotation Motion || NO DPP | 1h:59m
+16. Rotational Motion 07 : Torque (Part 03) || NO DPP || Extra Lecture || Rescheduled @05:15 PM | 1h:57m
+17. Rotational Motion 06 : Torque (Part 02) || NO DPP || Recorded | 33m
+18. Rotational Motion : Complete Homework Discussion of MOI Questions || Extra Lecture || Recorded | 2h:38m
+19. Rotational Motion 05 : Torque | 2h:4m
+20. Cross Product : Microlecture || (One Shot) || Extra Lecture || Recorded | 21m
+
+1. KTG and Thermodynamics 06 : Question Practice || Mean free Path || CP CV || NO DPP || Extra Lecture || Recorded || Rescheduled @08:00 PM | 1h:49m
+2. KTG and Thermodynamics 05 : Free Expansion || NO DPP | 2h:18m
+3. KTG and Thermodynamics 04 : rmix || Adiabatic Polytropic Process || NO DPP | 2h:14m
+4. KTG and Thermodynamics 03 : Question Practice on Cyclic Process, 1st law of Thermodynamics || Molar Specific Heat || NO DPP | 2h:15m
+5. KTG and Thermodynamics 02 : 1st law of Thermodynamics || Cyclic Process || NO DPP | 2h:22m
+6. KTG and Thermodynamics 01 : Kinetic Gas Equation || NO DPP | 1h:56m
+
+1. Oscillations 10 : Angular SHM (Compound Pendulum, Torsional Pendulum) || Phasor || Superposition of SHM (Maths) || Recorded | 2h:11m
+2. Oscillations 09 : Question Practice on SHM || Rescheduled @06:20 PM | 2h:18m
+3. Oscillations 08 : Question Practice || NO DPP | 2h:12m
+4. Oscillations 07 : Phasor SHM || NO DPP || Extra Lecture || Recorded | 45m
+5. Oscillations 06 : SHM Question Practice || NO DPP | 2h:19m
+6. Oscillations 05 : SHM in Spring || Question Practice || NO DPP || Recorded | 1h:29m
+7. Oscillations 04 : Graphs of SHM (Part 02) || Extra Lecture || Rescheduled @04:20 PM | 1h:36m
+8. Oscillations 03 : Graphs of SHM | 2h:8m
+9. Oscillations 02 : Equation of SHM || NO DPP || Rescheduled @06:35 PM | 1h:44m
+10. Oscillations 01 : SHM Equation and Introduction || NO DPP | 2h:26m
+
+1. Waves 13 : Question Practice || NO DPP || Extra Lecture || Recorded | 1h:56m
+2. Waves 12 : Revision || Question Practice | 1h:45m
+3. Waves 11 : Open Organ Pipe || Question Practice || NO DPP || Recorded | 1h:45m
+4. Waves 10 : Sound Wave, Velocity of Sound Wave || Characteristics of Sound || Loudness || NO DPP || Extra Lecture || Recorded | 2h:13m
+5. Waves 09 : Standing Wave (Part 02) | 2h:21m
+6. Waves 08 : Standing Wave || NO DPP || Rescheduled @06:30 PM | 1h:42m
+7. Waves 07 : Reflection and Transmission of Wave || Reflection from Free End and Fixed End || Rescheduled @06:20 PM | 2h:3m
+8. Waves 06 : Superposition of Wave || Rescheduled @03:45 PM | 1h:54m
+9. Waves 05 : Energy and Power and Sleeping || NO DPP || Rescheduled @06:50 PM | 1h:47m
+10. Waves 04 : Equation of Wave (Part 02) || NO DPP || Rescheduled @05:30 PM | 1h:32m
+11. Waves 03 : Equation of Wave || NO DPP | 2h:2m
+12. Waves 02 : Wave Velocity and Particle Velocity || NO DPP || Extra Lecture || Rescheduled @06:15 PM | 2h:8m
+13. Waves 01 : Introduction || NO DPP | 1h:54m
+
+1. Mechanical Properties of Fluids 13 : Question Practice || Extra Lecture || Rescheduled @07:15 PM | 2h:4m
+2. Mechanical Properties of Fluids 12 : Capillary tube and height in a Capillary tube (Part 02) || NO DPP || Extra Lecture | 2h:23m
+3. Mechanical Properties of Fluids 11 : Capillary tube & height in a Capillary tube || Rescheduled @06:20 PM | 2h:24m
+4. Mechanical Properties of Fluids 10 : Surface Tension Surface Energy || Idea of Excess Pressure | 2h:21m
+5. Mechanical Properties of Fluids 09 : Terminal Velocity || Viscocity || Surface Tension || NO DPP | 2h:15m
+6. Mechanical Properties of Fluids 08 : Velocity of Efflux || Terminal Velocity, Stokes law || Rescheduled @06:30 PM || NO DPP | 2h:18m
+7. Mechanical Properties of Fluids 07 : Equation of Continuity || Bernauli Theorem || Velocity of Efflux || NO DPP || Extra Lecture || Rescheduled @10:40 AM | 2h:16m
+8. Mechanical Properties of Fluids 06 : Question Practice on Hz Buoyancy || NO DPP | 2h:14m
+9. Mechanical Properties of Fluids 05 : Buoyant force || NO DPP || Rescheduled @06:25 PM | 1h:47m
+10. Mechanical Properties of Fluids 04 : Question Practice || NO DPP | 2h:6m
+11. Mechanical Properties of Fluids 03 : Pressure due to rotation of tube || Force due to Pressure || NO DPP | 2h:3m
+12. Mechanical Properties of Fluids 02 : Pressure Variation | 2h:7m
+13. Mechanical Properties of Fluids 01 : Pressure || NO DPP | 2h:12m
+
+1. Gravitation 05 : PYQs || Recorded || Extra Lecture | 1h:48m
+2. Gravitation 04 : Variation of Gravitation || NO DPP || Recorded | 2h:36m
+3. Gravitation 03 : Gravitational Potential Energy || NO DPP || Recorded | 2h:32m
+4. Gravitation 02 : Gravitational Field || Recorded || Rescheduled @08:00 PM | 1h:26m
+5. Gravitation 01 : Newton's Law of Gravitation || NO DPP || Recorded || Rescheduled @07:00 PM | 39m
+
+
+1. IUPAC Nomenclature 14 : KAQ || NO DPP || Extra Lecture || Recorded | 1h:10m
+2. IUPAC Nomenclature 13 : Discussion (Part-02) || NO DPP || Extra Lecture || Recorded | 1h:9m
+3. IUPAC Nomenclature 12 : Discussion || NO DPP || Extra Lecture || Recorded | 1h:3m
+4. IUPAC Nomenclature 11 : Naming of Ester and Epoxy || NO DPP | 1h:59m
+5. IUPAC Nomenclature 10 : IUPAC of FG-2 || Rescheduled @03:45 PM | 1h:45m
+6. IUPAC Nomenclature 09 : IUPAC of fg-1 | 2h:21m
+7. IUPAC Nomenclature 08 : IUPAC of Hydrocarbon-2 || Rescheduled @06:40 PM | 1h:52m
+8. IUPAC Nomenclature 07 : IUPAC of Hydrocarbon || Rescheduled @03:45 PM | 2h:15m
+9. IUPAC Nomenclature 06 : Questions | 2h:9m
+10. IUPAC Nomenclature 05 : Functional Group || Homologous Series | 1h:55m
+11. IUPAC Nomenclature 04 : General formula || Functional Group | 1h:59m
+12. IUPAC Nomenclature 03 : Degree of atom || Degree of unsaturation || NO DPP | 2h:3m
+13. IUPAC Nomenclature 02 : σ, π and Hybridisation || NO DPP | 1h:58m
+14. IUPAC Nomenclature 01 : History and Representation of organic compounds || NO DPP | 1h:52m
+
+
+1. General Organic Chemistry 21 : Discussion || NO DPP || Extra Lecture || Recorded | 1h:5m
+2. General Organic Chemistry 20 : Questions || NO DPP || Extra Lecture || Recorded | 1h:40m
+3. General Organic Chemistry 19 : Differential Extraction || NO DPP | 2h:13m
+4. General Organic Chemistry 18 : Basic Strength || NO DPP | 2h:6m
+5. General Organic Chemistry 17 : Acidic Strength || NO DPP | 1h:57m
+6. General Organic Chemistry 16 : Stability of Intermediate | 1h:36m
+7. General Organic Chemistry 15 : Application of effect-3 | 1h:39m
+8. General Organic Chemistry 14 : Application of effects-2 | 1h:57m
+9. General Organic Chemistry 13 : Application of effect-1 | 1h:48m
+10. General Organic Chemistry 12 : Hyperconjugation | 1h:32m
+11. General Organic Chemistry 11 : Electrodensity, Resonance effect || Aromaticity, Stability of RS || Resonating Structure || Extra Lecture || Recorded | 1h:14m
+12. General Organic Chemistry 10 : Aromaticity || NO DPP | 1h:58m
+13. General Organic Chemistry 09 : Resonance Effect | 2h:1m
+14. General Organic Chemistry 08 : Stability Of R.S. || NO DPP | 1h:44m
+15. General Organic Chemistry 07 : Resonating Structure -2 || No DPP | 1h:41m
+16. General Organic Chemistry 06 : Resonating Structure -1 | 1h:41m
+17. General Organic Chemistry 05 : IUPAC Practice || Rescheduled @06:00 PM | 1h:8m
+18. General Organic Chemistry 04 : Resonance | 1h:48m
+19. General Organic Chemistry 03 : Types of Inductive effect | 1h:39m
+17. General Organic Chemistry 02 : Inductive effect-1 || Rescheduled @06:00 PM | 2h:9m
+18. General Organic Chemistry 01 : Common naming| 2h:20m
+
+1. Isomerism 12 : Discussion || Rescheduled @05:50 PM | 1h:11m
+2. Isomerism 11 : Dipole Moment | 1h
+3. Isomerism 10 : Nomenclature of GI || NO DPP || Recorded || Rescheduled @09:00 PM | 1h:4m
+4. Isomerism 09 : GI-2 | 1h:36m
+5. Isomerism 08 : GI in Alkene and Cycloalkane | 1h:47m
+6. Isomerism 07 : Closed chain Conformation || NO DPP | 1h:39m
+7. Isomerism 06 : Gauche and Anti | 1h:47m
+8. Isomerism 05 : Open chain Conformations | 1h:45m
+9. Isomerism 04 : D-Exchange and % Enol | 1h:40m
+10. Isomerism 03 : Tautomerism | 1h:41m
+11. Isomerism 02 : Calculation of structured Isomers | 1h:40m
+12. Isomerism 01 : Questions || NO DPP | 1h:41m
+
+1. Hydrocarbon 07 : Elimination || Aromatic Substitution || NO DPP || Recorded || Extra Lecture | 42m
+2. Hydrocarbon 06 : Qzonolysis || Hot & Cold KMnO4 || NO DPP || Recorded | 1h:33m
+3. Hydrocarbon 05 : Sodalime decarboxylation || Specific Reaction || NO DPP || Extra Lecture || Recorded | 1h:10m
+4. Hydrocarbon 04 : Hydration of Alkene and Alkyne || Hydrogenation & Kharash effect || NO DPP || Extra Lecture || Recorded | 1h:24m
+5. Hydrocarbon 03 : Photohalogenation || Electrophilic addition Reaction || NO DPP || Extra Lecture || Recorded | 1h
+6. Hydrocarbon 02 : Reaction with Metal || Electrolysis || Extra Lecture || Recorded | 1h:23m
+7. Hydrocarbon 01 : Rearrangement of Carbocation || Attacking Reagents || Extra Lecture || Recorded | 1h:6m
+
+1. Purification and Analysis of Organic Compound 01 : Purification of Organic Compound || NO DPP || Extra Lecture || Recorded | 1h:17m
+
+1. Environmental Chemistry 01 : Environmental Chemistry || NO DPP || Extra Lecture || Recorded | 1h:5m
+
+12TH CURRENT-
+
+1. Relations and Functions 09 : Range of Basic Functions || Some common functions and Their Graphs || HW Discussion || NO DPP | 2h:1m
+2. Relations and Functions 08 : HW Discussion || Domain Involving Mod || Domain Involving Trigo | 1h:35m
+3. Relations and Functions 07 : Domain of a Function || Important Problems | 2h:6m
+4. Relations and Functions 06 : Number of Equivalence Relations || Bell Number || Defining Functions || NO DPP | 1h:55m
+5. Relations and Functions 05 : Number of Relations || Anti Symmetric Relations || HW Discussion || NO DPP || Rescheduled @02:00 PM | 1h:44m
+6. Relations and Functions 04 : HW Discussion || More Examples Types of Relations || Number of Relations || NO DPP | 1h:41m
+7. Relations and Functions 03 : HW Discussion || Inverse of a Relation || Types of Relations | 2h:4m
+8. Relations and Functions 02 : HW Discussion || More Examples on Relations || Cartesian Product of 3 Sets || NO DPP | 1h:47m
+9. Relations and Functions 01 : Cartesian Product of Sets || Defining Relations || Domain and Range of Relations | 1h:46m
+
+1. Electrostatics 24 : Problem Solving Based on Gauss law (Part 02) || Calculation of Electric field Using Gauss law | 1h:40m
+2. Electrostatics 23 : Applications of Gauss Law || Problems Solving Based on Gauss law | 1h:36m
+3. Electrostatics 22 : Flux Calculation from Closed Surface || Gauss Law and Its Application || NO DPP | 1h:38m
+4. Electrostatics 21 : Calculation of Electric Flux | 1h:37m
+5. Electrostatics 20 : Area Vector || Electric Flux || NO DPP | 1h:37m
+6. Electrostatics 19 : Electric Field lines and Its Properties | 1h:39m
+7. Electrostatics 18 : Motion of Charge Particle in Electric field | 1h:34m
+8. Electrostatics 17 : Motion of a Charge Particle in Uniform Electric field || NO DPP | 1h:35m
+9. Electrostatics 16 : Electric field Due to line Charge | 1h:33m
+10. Electrostatics 15 : Electric field due to Uniformly Charged Disc || Electric Field due to Infinitely long sheet || NO DPP | 1h:34m
+11. Electrostatics 14 : Electric field Due to Arc at Centre | 1h:47m
+12. Electrostatics 13 : Electric field Due to Uniformly Charged Ring on Axis || Charge Density | 1h:50m
+13. Electrostatics 12 : Variation of Electric field Perpendicular to line Joining Charges || NO DPP | 1h:53m
+14. Electrostatics 11 : Vector form of Electric Field due to Point Charge || Variation of Electric field Along to the line Joining them || NO DPP | 2h:20m
+15. Electrostatics 10 : EFI due to Point Charges | 1h:56m
+16. Electrostatics 09 : Nature of Equilibrium || Electric Field | 2h:11m
+17. Electrostatics 08 : Effect of Medium on Coulombic force || Miscellaneous Problem Solving | 2h:6m
+18. Electrostatics 07 : Problems solving on equilibrium of charge particle || Vectors form of Coulomb Law || NO DPP | 2h:15m
+19. Electrostatics 06 : Numerical based on Superposition Principle || Equilibrium of Charge Particle | 2h:7m
+20. Electrostatics 05 : Numerical based on combined application of Coulomb's law and Mechanics || Problem Solving based on Principle of Superposition | 2h:4m
+21. Electrostatics 04 : Important Analysis for Coulomb’s law || Application of Coulomb’s law | 2h:10m
+22. Electrostatics 03 : Numerical || Coulomb’s Law || Important Analysis || NO DPP | 1h:58m
+23. Electrostatics 02 : Method of Charging || Gold leaf Electroscope || Numerical | 1h:53m
+24. Electrostatics 01 : Electric Charge || Properties of Charge || Numerical || NO DPP | 2h
+
+
+1. Solutions 16 : Van't Hoff Factor || Henry's Law || Rescheduled @06:30 PM | 1h:49m
+2. Solutions 15 : Osmotic Pressure || Van't Hoff Factor || NO DPP | 2h:13m
+3. Solutions 14 : Depression in F.P || Osmotic Pressure | 2h:7m
+4. Solutions 13 : Azeotropes || Ideal and Non Ideal Solutions || Colligative Properties (Part 02) | 2h:4m
+5. Solutions 12 : Azeotropes || Ideal and Non Ideal Solutions || Colligative Properties | 1h:50m
+6. Solutions 11 : Vapour Pressure of Solutions || Evaporation and Condensation || Ideal and Non Ideal Solution || NO DPP | 1h:54m
+7. Solutions 10 : Vapour Pressure of solutions || Evaporation and Condensation | 2h:6m
+8. Solutions 09 : Vapour Pressure of Solutions || NO DPP | 1h:56m
+9. Solutions 08 : Vapour Pressure of Pure liquid || Vapour Pressure of Solution | 1h:59m
+10. Solutions 07 : Normality || Vapour Pressure of Pure liquid || NO DPP | 1h:54m
+11. Solutions 06 : Strength of Solution || Formality || Normality || Volume Strength of H2O2 | 2h:7m
+12. Solutions 05 : % Concentration terms || Parts Concentration terms || Strength of Solution || Rescheduled @06:30 PM | 1h:58m
+13. Solutions 04 : Interconversion of Molarity and Molality || % Concentration terms | 1h:54m
+14. Solutions 03 : Molarity || Molality || Mole Fraction | 1h:55m
+15. Solutions 02 : Types of Solution || Concentration Terms || Molarity | 1h:52m
+16. Solutions 01 : Solute and Solvent || Types of Solutions || Different Concentration Terms || NO DPP | 1h:43m
+
+1. Chemical Kinetics 13 : Effect of Temperature on Rate || Complex First Order Reactions (Part 03) || NO DPP | 1h:7m
+2. Chemical Kinetics 12 : Effect of Temperature on Rate || Complex First Order Reactions (Part 02) | 1h:36m
+3. Chemical Kinetics 11 : Effect of Temperature on Rate || Complex First Order Reactions | 1h:41m
+4. Chemical Kinetics 10 : Effect of Temperature on Rate (Part 02) | 1h:38m
+5. Chemical Kinetics 09 : Effect of Temperature on Rate | 1h:38m
+6. Chemical Kinetics 08 : First Order Kinetics (Part 04) || NO DPP | 1h:40m
+7. Chemical Kinetics 07 : First Order Kinetics (Part 03) | 1h:35m
+8. Chemical Kinetics 06 : First Order Kinetics (Part 02) | 1h:44m
+9. Chemical Kinetics 05 : First Order Kinetics || NO DPP | 1h:33m
+10. Chemical Kinetics 04 : Homework Discussion || Zero Order Reaction || First Order Reaction | 1h:36m
+11. Chemical Kinetics 03 : Homework Discussion || Mechanism Verification || Zero Order Reaction | 1h:38m
+12. Chemical Kinetics 02 : Factors Affecting Rate || Rate law | 1h:50m
+13. Chemical Kinetics 01 : Home work Discussion || Rate of Reaction || NO DPP | 1h:52m
+
+1. Electrochemistry 06 : Home Work Discussion || Nernst Equation (Part 02) || NO DPP | 1h:33m
+2. Electrochemistry 05 : Home Work Discussion || Nernst Equation | 1h:21m
+3. Electrochemistry 04 : Electrode Potential || Galvanic or Voltaic Cell (Part 04) || NO DPP || Rescheduled @08:00 PM | 1h:3m
+4. Electrochemistry 03 : Electrode Potential || Galvanic or Voltaic Cell (Part 03) || Extra Lecture | 1h:58m
+5. Electrochemistry 02 : Electrode Potential || Galvanic or Voltaic Cell (Part 02) || Rescheduled @08:00 PM | 1h:37m
+6. Electrochemistry 01 : Electrode Potential || Galvanic or Voltaic Cell || NO DPP || Rescheduled @01:00 PM | 1h:55m
+
