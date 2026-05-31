@@ -22,15 +22,27 @@ import type {
 import type {
   Analytics,
   BacklogSummary,
+  CalendarTask,
+  CalendarTaskInput,
+  CalendarTaskUpdate,
   Chapter,
   ChapterInput,
   ChapterUpdate,
   DailyCommandCenter,
+  DailyLog,
+  DailyLogInput,
+  DailyLogResult,
   DashboardSummary,
+  DataBackupInput,
+  DataBackupResult,
+  EloSummary,
+  ExportData200,
   Formula,
   FormulaInput,
   FormulaUpdate,
   GetAnalyticsParams,
+  GetDailyLogHistoryParams,
+  GetDailyLogParams,
   HealthStatus,
   ImportLecturesInput,
   ImportResult,
@@ -38,6 +50,7 @@ import type {
   LectureInput,
   LectureUpdate,
   LectureWithRevisions,
+  ListCalendarTasksParams,
   ListChaptersParams,
   ListFormulasParams,
   ListLecturesParams,
@@ -2400,6 +2413,767 @@ export function useGetSubjectDashboard<TData = Awaited<ReturnType<typeof getSubj
 
 
 
+
+export const getGetDailyLogUrl = (params?: GetDailyLogParams,) => {
+  const normalizedParams = new URLSearchParams();
+
+  Object.entries(params || {}).forEach(([key, value]) => {
+
+    if (value !== undefined) {
+      normalizedParams.append(key, value === null ? 'null' : value.toString())
+    }
+  });
+
+  const stringifiedParams = normalizedParams.toString();
+
+  return stringifiedParams.length > 0 ? `/api/daily-log?${stringifiedParams}` : `/api/daily-log`
+}
+
+/**
+ * @summary Get today's (or specific date's) daily log entry
+ */
+export const getDailyLog = async (params?: GetDailyLogParams, options?: RequestInit): Promise<DailyLog | null> => {
+
+  return customFetch<DailyLog | null>(getGetDailyLogUrl(params),
+  {
+    ...options,
+    method: 'GET'
+
+
+  }
+);}
+
+
+
+
+
+export const getGetDailyLogQueryKey = (params?: GetDailyLogParams,) => {
+    return [
+    `/api/daily-log`, ...(params ? [params] : [])
+    ] as const;
+    }
+
+
+export const getGetDailyLogQueryOptions = <TData = Awaited<ReturnType<typeof getDailyLog>>, TError = ErrorType<unknown>>(params?: GetDailyLogParams, options?: { query?:UseQueryOptions<Awaited<ReturnType<typeof getDailyLog>>, TError, TData>, request?: SecondParameter<typeof customFetch>}
+) => {
+
+const {query: queryOptions, request: requestOptions} = options ?? {};
+
+  const queryKey =  queryOptions?.queryKey ?? getGetDailyLogQueryKey(params);
+
+
+
+    const queryFn: QueryFunction<Awaited<ReturnType<typeof getDailyLog>>> = ({ signal }) => getDailyLog(params, { signal, ...requestOptions });
+
+
+
+
+
+   return  { queryKey, queryFn, ...queryOptions} as UseQueryOptions<Awaited<ReturnType<typeof getDailyLog>>, TError, TData> & { queryKey: QueryKey }
+}
+
+export type GetDailyLogQueryResult = NonNullable<Awaited<ReturnType<typeof getDailyLog>>>
+export type GetDailyLogQueryError = ErrorType<unknown>
+
+
+/**
+ * @summary Get today's (or specific date's) daily log entry
+ */
+
+export function useGetDailyLog<TData = Awaited<ReturnType<typeof getDailyLog>>, TError = ErrorType<unknown>>(
+ params?: GetDailyLogParams, options?: { query?:UseQueryOptions<Awaited<ReturnType<typeof getDailyLog>>, TError, TData>, request?: SecondParameter<typeof customFetch>}
+
+ ):  UseQueryResult<TData, TError> & { queryKey: QueryKey } {
+
+  const queryOptions = getGetDailyLogQueryOptions(params,options)
+
+  const query = useQuery(queryOptions) as  UseQueryResult<TData, TError> & { queryKey: QueryKey };
+
+  return { ...query, queryKey: queryOptions.queryKey };
+}
+
+
+
+
+
+
+
+export const getSubmitDailyLogUrl = () => {
+
+
+
+
+  return `/api/daily-log`
+}
+
+/**
+ * @summary Submit or update daily log and recalculate ELO
+ */
+export const submitDailyLog = async (dailyLogInput: DailyLogInput, options?: RequestInit): Promise<DailyLogResult> => {
+
+  return customFetch<DailyLogResult>(getSubmitDailyLogUrl(),
+  {
+    ...options,
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...options?.headers },
+    body: JSON.stringify(
+      dailyLogInput,)
+  }
+);}
+
+
+
+
+export const getSubmitDailyLogMutationOptions = <TError = ErrorType<unknown>,
+    TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof submitDailyLog>>, TError,{data: BodyType<DailyLogInput>}, TContext>, request?: SecondParameter<typeof customFetch>}
+): UseMutationOptions<Awaited<ReturnType<typeof submitDailyLog>>, TError,{data: BodyType<DailyLogInput>}, TContext> => {
+
+const mutationKey = ['submitDailyLog'];
+const {mutation: mutationOptions, request: requestOptions} = options ?
+      options.mutation && 'mutationKey' in options.mutation && options.mutation.mutationKey ?
+      options
+      : {...options, mutation: {...options.mutation, mutationKey}}
+      : {mutation: { mutationKey, }, request: undefined};
+
+
+
+
+      const mutationFn: MutationFunction<Awaited<ReturnType<typeof submitDailyLog>>, {data: BodyType<DailyLogInput>}> = (props) => {
+          const {data} = props ?? {};
+
+          return  submitDailyLog(data,requestOptions)
+        }
+
+
+
+
+
+
+  return  { mutationFn, ...mutationOptions }}
+
+    export type SubmitDailyLogMutationResult = NonNullable<Awaited<ReturnType<typeof submitDailyLog>>>
+    export type SubmitDailyLogMutationBody = BodyType<DailyLogInput>
+    export type SubmitDailyLogMutationError = ErrorType<unknown>
+
+    /**
+ * @summary Submit or update daily log and recalculate ELO
+ */
+export const useSubmitDailyLog = <TError = ErrorType<unknown>,
+    TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof submitDailyLog>>, TError,{data: BodyType<DailyLogInput>}, TContext>, request?: SecondParameter<typeof customFetch>}
+ ): UseMutationResult<
+        Awaited<ReturnType<typeof submitDailyLog>>,
+        TError,
+        {data: BodyType<DailyLogInput>},
+        TContext
+      > => {
+      return useMutation(getSubmitDailyLogMutationOptions(options));
+    }
+
+export const getGetDailyLogHistoryUrl = (params?: GetDailyLogHistoryParams,) => {
+  const normalizedParams = new URLSearchParams();
+
+  Object.entries(params || {}).forEach(([key, value]) => {
+
+    if (value !== undefined) {
+      normalizedParams.append(key, value === null ? 'null' : value.toString())
+    }
+  });
+
+  const stringifiedParams = normalizedParams.toString();
+
+  return stringifiedParams.length > 0 ? `/api/daily-log/history?${stringifiedParams}` : `/api/daily-log/history`
+}
+
+/**
+ * @summary Get daily log history
+ */
+export const getDailyLogHistory = async (params?: GetDailyLogHistoryParams, options?: RequestInit): Promise<DailyLog[]> => {
+
+  return customFetch<DailyLog[]>(getGetDailyLogHistoryUrl(params),
+  {
+    ...options,
+    method: 'GET'
+
+
+  }
+);}
+
+
+
+
+
+export const getGetDailyLogHistoryQueryKey = (params?: GetDailyLogHistoryParams,) => {
+    return [
+    `/api/daily-log/history`, ...(params ? [params] : [])
+    ] as const;
+    }
+
+
+export const getGetDailyLogHistoryQueryOptions = <TData = Awaited<ReturnType<typeof getDailyLogHistory>>, TError = ErrorType<unknown>>(params?: GetDailyLogHistoryParams, options?: { query?:UseQueryOptions<Awaited<ReturnType<typeof getDailyLogHistory>>, TError, TData>, request?: SecondParameter<typeof customFetch>}
+) => {
+
+const {query: queryOptions, request: requestOptions} = options ?? {};
+
+  const queryKey =  queryOptions?.queryKey ?? getGetDailyLogHistoryQueryKey(params);
+
+
+
+    const queryFn: QueryFunction<Awaited<ReturnType<typeof getDailyLogHistory>>> = ({ signal }) => getDailyLogHistory(params, { signal, ...requestOptions });
+
+
+
+
+
+   return  { queryKey, queryFn, ...queryOptions} as UseQueryOptions<Awaited<ReturnType<typeof getDailyLogHistory>>, TError, TData> & { queryKey: QueryKey }
+}
+
+export type GetDailyLogHistoryQueryResult = NonNullable<Awaited<ReturnType<typeof getDailyLogHistory>>>
+export type GetDailyLogHistoryQueryError = ErrorType<unknown>
+
+
+/**
+ * @summary Get daily log history
+ */
+
+export function useGetDailyLogHistory<TData = Awaited<ReturnType<typeof getDailyLogHistory>>, TError = ErrorType<unknown>>(
+ params?: GetDailyLogHistoryParams, options?: { query?:UseQueryOptions<Awaited<ReturnType<typeof getDailyLogHistory>>, TError, TData>, request?: SecondParameter<typeof customFetch>}
+
+ ):  UseQueryResult<TData, TError> & { queryKey: QueryKey } {
+
+  const queryOptions = getGetDailyLogHistoryQueryOptions(params,options)
+
+  const query = useQuery(queryOptions) as  UseQueryResult<TData, TError> & { queryKey: QueryKey };
+
+  return { ...query, queryKey: queryOptions.queryKey };
+}
+
+
+
+
+
+
+
+export const getGetEloSummaryUrl = () => {
+
+
+
+
+  return `/api/elo`
+}
+
+/**
+ * @summary Get current ELO, history, and monthly targets
+ */
+export const getEloSummary = async ( options?: RequestInit): Promise<EloSummary> => {
+
+  return customFetch<EloSummary>(getGetEloSummaryUrl(),
+  {
+    ...options,
+    method: 'GET'
+
+
+  }
+);}
+
+
+
+
+
+export const getGetEloSummaryQueryKey = () => {
+    return [
+    `/api/elo`
+    ] as const;
+    }
+
+
+export const getGetEloSummaryQueryOptions = <TData = Awaited<ReturnType<typeof getEloSummary>>, TError = ErrorType<unknown>>( options?: { query?:UseQueryOptions<Awaited<ReturnType<typeof getEloSummary>>, TError, TData>, request?: SecondParameter<typeof customFetch>}
+) => {
+
+const {query: queryOptions, request: requestOptions} = options ?? {};
+
+  const queryKey =  queryOptions?.queryKey ?? getGetEloSummaryQueryKey();
+
+
+
+    const queryFn: QueryFunction<Awaited<ReturnType<typeof getEloSummary>>> = ({ signal }) => getEloSummary({ signal, ...requestOptions });
+
+
+
+
+
+   return  { queryKey, queryFn, ...queryOptions} as UseQueryOptions<Awaited<ReturnType<typeof getEloSummary>>, TError, TData> & { queryKey: QueryKey }
+}
+
+export type GetEloSummaryQueryResult = NonNullable<Awaited<ReturnType<typeof getEloSummary>>>
+export type GetEloSummaryQueryError = ErrorType<unknown>
+
+
+/**
+ * @summary Get current ELO, history, and monthly targets
+ */
+
+export function useGetEloSummary<TData = Awaited<ReturnType<typeof getEloSummary>>, TError = ErrorType<unknown>>(
+  options?: { query?:UseQueryOptions<Awaited<ReturnType<typeof getEloSummary>>, TError, TData>, request?: SecondParameter<typeof customFetch>}
+
+ ):  UseQueryResult<TData, TError> & { queryKey: QueryKey } {
+
+  const queryOptions = getGetEloSummaryQueryOptions(options)
+
+  const query = useQuery(queryOptions) as  UseQueryResult<TData, TError> & { queryKey: QueryKey };
+
+  return { ...query, queryKey: queryOptions.queryKey };
+}
+
+
+
+
+
+
+
+export const getListCalendarTasksUrl = (params?: ListCalendarTasksParams,) => {
+  const normalizedParams = new URLSearchParams();
+
+  Object.entries(params || {}).forEach(([key, value]) => {
+
+    if (value !== undefined) {
+      normalizedParams.append(key, value === null ? 'null' : value.toString())
+    }
+  });
+
+  const stringifiedParams = normalizedParams.toString();
+
+  return stringifiedParams.length > 0 ? `/api/calendar-tasks?${stringifiedParams}` : `/api/calendar-tasks`
+}
+
+/**
+ * @summary List calendar tasks, optionally filtered by month/date
+ */
+export const listCalendarTasks = async (params?: ListCalendarTasksParams, options?: RequestInit): Promise<CalendarTask[]> => {
+
+  return customFetch<CalendarTask[]>(getListCalendarTasksUrl(params),
+  {
+    ...options,
+    method: 'GET'
+
+
+  }
+);}
+
+
+
+
+
+export const getListCalendarTasksQueryKey = (params?: ListCalendarTasksParams,) => {
+    return [
+    `/api/calendar-tasks`, ...(params ? [params] : [])
+    ] as const;
+    }
+
+
+export const getListCalendarTasksQueryOptions = <TData = Awaited<ReturnType<typeof listCalendarTasks>>, TError = ErrorType<unknown>>(params?: ListCalendarTasksParams, options?: { query?:UseQueryOptions<Awaited<ReturnType<typeof listCalendarTasks>>, TError, TData>, request?: SecondParameter<typeof customFetch>}
+) => {
+
+const {query: queryOptions, request: requestOptions} = options ?? {};
+
+  const queryKey =  queryOptions?.queryKey ?? getListCalendarTasksQueryKey(params);
+
+
+
+    const queryFn: QueryFunction<Awaited<ReturnType<typeof listCalendarTasks>>> = ({ signal }) => listCalendarTasks(params, { signal, ...requestOptions });
+
+
+
+
+
+   return  { queryKey, queryFn, ...queryOptions} as UseQueryOptions<Awaited<ReturnType<typeof listCalendarTasks>>, TError, TData> & { queryKey: QueryKey }
+}
+
+export type ListCalendarTasksQueryResult = NonNullable<Awaited<ReturnType<typeof listCalendarTasks>>>
+export type ListCalendarTasksQueryError = ErrorType<unknown>
+
+
+/**
+ * @summary List calendar tasks, optionally filtered by month/date
+ */
+
+export function useListCalendarTasks<TData = Awaited<ReturnType<typeof listCalendarTasks>>, TError = ErrorType<unknown>>(
+ params?: ListCalendarTasksParams, options?: { query?:UseQueryOptions<Awaited<ReturnType<typeof listCalendarTasks>>, TError, TData>, request?: SecondParameter<typeof customFetch>}
+
+ ):  UseQueryResult<TData, TError> & { queryKey: QueryKey } {
+
+  const queryOptions = getListCalendarTasksQueryOptions(params,options)
+
+  const query = useQuery(queryOptions) as  UseQueryResult<TData, TError> & { queryKey: QueryKey };
+
+  return { ...query, queryKey: queryOptions.queryKey };
+}
+
+
+
+
+
+
+
+export const getCreateCalendarTaskUrl = () => {
+
+
+
+
+  return `/api/calendar-tasks`
+}
+
+/**
+ * @summary Create a calendar task
+ */
+export const createCalendarTask = async (calendarTaskInput: CalendarTaskInput, options?: RequestInit): Promise<CalendarTask> => {
+
+  return customFetch<CalendarTask>(getCreateCalendarTaskUrl(),
+  {
+    ...options,
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...options?.headers },
+    body: JSON.stringify(
+      calendarTaskInput,)
+  }
+);}
+
+
+
+
+export const getCreateCalendarTaskMutationOptions = <TError = ErrorType<unknown>,
+    TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof createCalendarTask>>, TError,{data: BodyType<CalendarTaskInput>}, TContext>, request?: SecondParameter<typeof customFetch>}
+): UseMutationOptions<Awaited<ReturnType<typeof createCalendarTask>>, TError,{data: BodyType<CalendarTaskInput>}, TContext> => {
+
+const mutationKey = ['createCalendarTask'];
+const {mutation: mutationOptions, request: requestOptions} = options ?
+      options.mutation && 'mutationKey' in options.mutation && options.mutation.mutationKey ?
+      options
+      : {...options, mutation: {...options.mutation, mutationKey}}
+      : {mutation: { mutationKey, }, request: undefined};
+
+
+
+
+      const mutationFn: MutationFunction<Awaited<ReturnType<typeof createCalendarTask>>, {data: BodyType<CalendarTaskInput>}> = (props) => {
+          const {data} = props ?? {};
+
+          return  createCalendarTask(data,requestOptions)
+        }
+
+
+
+
+
+
+  return  { mutationFn, ...mutationOptions }}
+
+    export type CreateCalendarTaskMutationResult = NonNullable<Awaited<ReturnType<typeof createCalendarTask>>>
+    export type CreateCalendarTaskMutationBody = BodyType<CalendarTaskInput>
+    export type CreateCalendarTaskMutationError = ErrorType<unknown>
+
+    /**
+ * @summary Create a calendar task
+ */
+export const useCreateCalendarTask = <TError = ErrorType<unknown>,
+    TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof createCalendarTask>>, TError,{data: BodyType<CalendarTaskInput>}, TContext>, request?: SecondParameter<typeof customFetch>}
+ ): UseMutationResult<
+        Awaited<ReturnType<typeof createCalendarTask>>,
+        TError,
+        {data: BodyType<CalendarTaskInput>},
+        TContext
+      > => {
+      return useMutation(getCreateCalendarTaskMutationOptions(options));
+    }
+
+export const getUpdateCalendarTaskUrl = (id: number,) => {
+
+
+
+
+  return `/api/calendar-tasks/${id}`
+}
+
+/**
+ * @summary Update a calendar task
+ */
+export const updateCalendarTask = async (id: number,
+    calendarTaskUpdate: CalendarTaskUpdate, options?: RequestInit): Promise<CalendarTask> => {
+
+  return customFetch<CalendarTask>(getUpdateCalendarTaskUrl(id),
+  {
+    ...options,
+    method: 'PATCH',
+    headers: { 'Content-Type': 'application/json', ...options?.headers },
+    body: JSON.stringify(
+      calendarTaskUpdate,)
+  }
+);}
+
+
+
+
+export const getUpdateCalendarTaskMutationOptions = <TError = ErrorType<unknown>,
+    TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof updateCalendarTask>>, TError,{id: number;data: BodyType<CalendarTaskUpdate>}, TContext>, request?: SecondParameter<typeof customFetch>}
+): UseMutationOptions<Awaited<ReturnType<typeof updateCalendarTask>>, TError,{id: number;data: BodyType<CalendarTaskUpdate>}, TContext> => {
+
+const mutationKey = ['updateCalendarTask'];
+const {mutation: mutationOptions, request: requestOptions} = options ?
+      options.mutation && 'mutationKey' in options.mutation && options.mutation.mutationKey ?
+      options
+      : {...options, mutation: {...options.mutation, mutationKey}}
+      : {mutation: { mutationKey, }, request: undefined};
+
+
+
+
+      const mutationFn: MutationFunction<Awaited<ReturnType<typeof updateCalendarTask>>, {id: number;data: BodyType<CalendarTaskUpdate>}> = (props) => {
+          const {id,data} = props ?? {};
+
+          return  updateCalendarTask(id,data,requestOptions)
+        }
+
+
+
+
+
+
+  return  { mutationFn, ...mutationOptions }}
+
+    export type UpdateCalendarTaskMutationResult = NonNullable<Awaited<ReturnType<typeof updateCalendarTask>>>
+    export type UpdateCalendarTaskMutationBody = BodyType<CalendarTaskUpdate>
+    export type UpdateCalendarTaskMutationError = ErrorType<unknown>
+
+    /**
+ * @summary Update a calendar task
+ */
+export const useUpdateCalendarTask = <TError = ErrorType<unknown>,
+    TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof updateCalendarTask>>, TError,{id: number;data: BodyType<CalendarTaskUpdate>}, TContext>, request?: SecondParameter<typeof customFetch>}
+ ): UseMutationResult<
+        Awaited<ReturnType<typeof updateCalendarTask>>,
+        TError,
+        {id: number;data: BodyType<CalendarTaskUpdate>},
+        TContext
+      > => {
+      return useMutation(getUpdateCalendarTaskMutationOptions(options));
+    }
+
+export const getDeleteCalendarTaskUrl = (id: number,) => {
+
+
+
+
+  return `/api/calendar-tasks/${id}`
+}
+
+/**
+ * @summary Delete a calendar task
+ */
+export const deleteCalendarTask = async (id: number, options?: RequestInit): Promise<void> => {
+
+  return customFetch<void>(getDeleteCalendarTaskUrl(id),
+  {
+    ...options,
+    method: 'DELETE'
+
+
+  }
+);}
+
+
+
+
+export const getDeleteCalendarTaskMutationOptions = <TError = ErrorType<unknown>,
+    TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof deleteCalendarTask>>, TError,{id: number}, TContext>, request?: SecondParameter<typeof customFetch>}
+): UseMutationOptions<Awaited<ReturnType<typeof deleteCalendarTask>>, TError,{id: number}, TContext> => {
+
+const mutationKey = ['deleteCalendarTask'];
+const {mutation: mutationOptions, request: requestOptions} = options ?
+      options.mutation && 'mutationKey' in options.mutation && options.mutation.mutationKey ?
+      options
+      : {...options, mutation: {...options.mutation, mutationKey}}
+      : {mutation: { mutationKey, }, request: undefined};
+
+
+
+
+      const mutationFn: MutationFunction<Awaited<ReturnType<typeof deleteCalendarTask>>, {id: number}> = (props) => {
+          const {id} = props ?? {};
+
+          return  deleteCalendarTask(id,requestOptions)
+        }
+
+
+
+
+
+
+  return  { mutationFn, ...mutationOptions }}
+
+    export type DeleteCalendarTaskMutationResult = NonNullable<Awaited<ReturnType<typeof deleteCalendarTask>>>
+
+    export type DeleteCalendarTaskMutationError = ErrorType<unknown>
+
+    /**
+ * @summary Delete a calendar task
+ */
+export const useDeleteCalendarTask = <TError = ErrorType<unknown>,
+    TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof deleteCalendarTask>>, TError,{id: number}, TContext>, request?: SecondParameter<typeof customFetch>}
+ ): UseMutationResult<
+        Awaited<ReturnType<typeof deleteCalendarTask>>,
+        TError,
+        {id: number},
+        TContext
+      > => {
+      return useMutation(getDeleteCalendarTaskMutationOptions(options));
+    }
+
+export const getExportDataUrl = () => {
+
+
+
+
+  return `/api/export`
+}
+
+/**
+ * @summary Export all data as JSON
+ */
+export const exportData = async ( options?: RequestInit): Promise<ExportData200> => {
+
+  return customFetch<ExportData200>(getExportDataUrl(),
+  {
+    ...options,
+    method: 'GET'
+
+
+  }
+);}
+
+
+
+
+
+export const getExportDataQueryKey = () => {
+    return [
+    `/api/export`
+    ] as const;
+    }
+
+
+export const getExportDataQueryOptions = <TData = Awaited<ReturnType<typeof exportData>>, TError = ErrorType<unknown>>( options?: { query?:UseQueryOptions<Awaited<ReturnType<typeof exportData>>, TError, TData>, request?: SecondParameter<typeof customFetch>}
+) => {
+
+const {query: queryOptions, request: requestOptions} = options ?? {};
+
+  const queryKey =  queryOptions?.queryKey ?? getExportDataQueryKey();
+
+
+
+    const queryFn: QueryFunction<Awaited<ReturnType<typeof exportData>>> = ({ signal }) => exportData({ signal, ...requestOptions });
+
+
+
+
+
+   return  { queryKey, queryFn, ...queryOptions} as UseQueryOptions<Awaited<ReturnType<typeof exportData>>, TError, TData> & { queryKey: QueryKey }
+}
+
+export type ExportDataQueryResult = NonNullable<Awaited<ReturnType<typeof exportData>>>
+export type ExportDataQueryError = ErrorType<unknown>
+
+
+/**
+ * @summary Export all data as JSON
+ */
+
+export function useExportData<TData = Awaited<ReturnType<typeof exportData>>, TError = ErrorType<unknown>>(
+  options?: { query?:UseQueryOptions<Awaited<ReturnType<typeof exportData>>, TError, TData>, request?: SecondParameter<typeof customFetch>}
+
+ ):  UseQueryResult<TData, TError> & { queryKey: QueryKey } {
+
+  const queryOptions = getExportDataQueryOptions(options)
+
+  const query = useQuery(queryOptions) as  UseQueryResult<TData, TError> & { queryKey: QueryKey };
+
+  return { ...query, queryKey: queryOptions.queryKey };
+}
+
+
+
+
+
+
+
+export const getRestoreDataUrl = () => {
+
+
+
+
+  return `/api/import-data`
+}
+
+/**
+ * @summary Import data from JSON backup
+ */
+export const restoreData = async (dataBackupInput: DataBackupInput, options?: RequestInit): Promise<DataBackupResult> => {
+
+  return customFetch<DataBackupResult>(getRestoreDataUrl(),
+  {
+    ...options,
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json', ...options?.headers },
+    body: JSON.stringify(
+      dataBackupInput,)
+  }
+);}
+
+
+
+
+export const getRestoreDataMutationOptions = <TError = ErrorType<unknown>,
+    TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof restoreData>>, TError,{data: BodyType<DataBackupInput>}, TContext>, request?: SecondParameter<typeof customFetch>}
+): UseMutationOptions<Awaited<ReturnType<typeof restoreData>>, TError,{data: BodyType<DataBackupInput>}, TContext> => {
+
+const mutationKey = ['restoreData'];
+const {mutation: mutationOptions, request: requestOptions} = options ?
+      options.mutation && 'mutationKey' in options.mutation && options.mutation.mutationKey ?
+      options
+      : {...options, mutation: {...options.mutation, mutationKey}}
+      : {mutation: { mutationKey, }, request: undefined};
+
+
+
+
+      const mutationFn: MutationFunction<Awaited<ReturnType<typeof restoreData>>, {data: BodyType<DataBackupInput>}> = (props) => {
+          const {data} = props ?? {};
+
+          return  restoreData(data,requestOptions)
+        }
+
+
+
+
+
+
+  return  { mutationFn, ...mutationOptions }}
+
+    export type RestoreDataMutationResult = NonNullable<Awaited<ReturnType<typeof restoreData>>>
+    export type RestoreDataMutationBody = BodyType<DataBackupInput>
+    export type RestoreDataMutationError = ErrorType<unknown>
+
+    /**
+ * @summary Import data from JSON backup
+ */
+export const useRestoreData = <TError = ErrorType<unknown>,
+    TContext = unknown>(options?: { mutation?:UseMutationOptions<Awaited<ReturnType<typeof restoreData>>, TError,{data: BodyType<DataBackupInput>}, TContext>, request?: SecondParameter<typeof customFetch>}
+ ): UseMutationResult<
+        Awaited<ReturnType<typeof restoreData>>,
+        TError,
+        {data: BodyType<DataBackupInput>},
+        TContext
+      > => {
+      return useMutation(getRestoreDataMutationOptions(options));
+    }
 
 export const getGetSettingsUrl = () => {
 

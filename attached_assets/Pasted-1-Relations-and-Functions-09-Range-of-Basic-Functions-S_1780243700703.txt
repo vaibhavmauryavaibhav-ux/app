@@ -1,0 +1,74 @@
+1. Relations and Functions 09 : Range of Basic Functions || Some common functions and Their Graphs || HW Discussion || NO DPP | 2h:1m
+2. Relations and Functions 08 : HW Discussion || Domain Involving Mod || Domain Involving Trigo | 1h:35m
+3. Relations and Functions 07 : Domain of a Function || Important Problems | 2h:6m
+4. Relations and Functions 06 : Number of Equivalence Relations || Bell Number || Defining Functions || NO DPP | 1h:55m
+5. Relations and Functions 05 : Number of Relations || Anti Symmetric Relations || HW Discussion || NO DPP || Rescheduled @02:00 PM | 1h:44m
+6. Relations and Functions 04 : HW Discussion || More Examples Types of Relations || Number of Relations || NO DPP | 1h:41m
+7. Relations and Functions 03 : HW Discussion || Inverse of a Relation || Types of Relations | 2h:4m
+8. Relations and Functions 02 : HW Discussion || More Examples on Relations || Cartesian Product of 3 Sets || NO DPP | 1h:47m
+9. Relations and Functions 01 : Cartesian Product of Sets || Defining Relations || Domain and Range of Relations | 1h:46m
+
+1. Electrostatics 24 : Problem Solving Based on Gauss law (Part 02) || Calculation of Electric field Using Gauss law | 1h:40m
+2. Electrostatics 23 : Applications of Gauss Law || Problems Solving Based on Gauss law | 1h:36m
+3. Electrostatics 22 : Flux Calculation from Closed Surface || Gauss Law and Its Application || NO DPP | 1h:38m
+4. Electrostatics 21 : Calculation of Electric Flux | 1h:37m
+5. Electrostatics 20 : Area Vector || Electric Flux || NO DPP | 1h:37m
+6. Electrostatics 19 : Electric Field lines and Its Properties | 1h:39m
+7. Electrostatics 18 : Motion of Charge Particle in Electric field | 1h:34m
+8. Electrostatics 17 : Motion of a Charge Particle in Uniform Electric field || NO DPP | 1h:35m
+9. Electrostatics 16 : Electric field Due to line Charge | 1h:33m
+10. Electrostatics 15 : Electric field due to Uniformly Charged Disc || Electric Field due to Infinitely long sheet || NO DPP | 1h:34m
+11. Electrostatics 14 : Electric field Due to Arc at Centre | 1h:47m
+12. Electrostatics 13 : Electric field Due to Uniformly Charged Ring on Axis || Charge Density | 1h:50m
+13. Electrostatics 12 : Variation of Electric field Perpendicular to line Joining Charges || NO DPP | 1h:53m
+14. Electrostatics 11 : Vector form of Electric Field due to Point Charge || Variation of Electric field Along to the line Joining them || NO DPP | 2h:20m
+15. Electrostatics 10 : EFI due to Point Charges | 1h:56m
+16. Electrostatics 09 : Nature of Equilibrium || Electric Field | 2h:11m
+17. Electrostatics 08 : Effect of Medium on Coulombic force || Miscellaneous Problem Solving | 2h:6m
+18. Electrostatics 07 : Problems solving on equilibrium of charge particle || Vectors form of Coulomb Law || NO DPP | 2h:15m
+19. Electrostatics 06 : Numerical based on Superposition Principle || Equilibrium of Charge Particle | 2h:7m
+20. Electrostatics 05 : Numerical based on combined application of Coulomb's law and Mechanics || Problem Solving based on Principle of Superposition | 2h:4m
+21. Electrostatics 04 : Important Analysis for Coulomb’s law || Application of Coulomb’s law | 2h:10m
+22. Electrostatics 03 : Numerical || Coulomb’s Law || Important Analysis || NO DPP | 1h:58m
+23. Electrostatics 02 : Method of Charging || Gold leaf Electroscope || Numerical | 1h:53m
+24. Electrostatics 01 : Electric Charge || Properties of Charge || Numerical || NO DPP | 2h
+
+
+1. Solutions 16 : Van't Hoff Factor || Henry's Law || Rescheduled @06:30 PM | 1h:49m
+2. Solutions 15 : Osmotic Pressure || Van't Hoff Factor || NO DPP | 2h:13m
+3. Solutions 14 : Depression in F.P || Osmotic Pressure | 2h:7m
+4. Solutions 13 : Azeotropes || Ideal and Non Ideal Solutions || Colligative Properties (Part 02) | 2h:4m
+5. Solutions 12 : Azeotropes || Ideal and Non Ideal Solutions || Colligative Properties | 1h:50m
+6. Solutions 11 : Vapour Pressure of Solutions || Evaporation and Condensation || Ideal and Non Ideal Solution || NO DPP | 1h:54m
+7. Solutions 10 : Vapour Pressure of solutions || Evaporation and Condensation | 2h:6m
+8. Solutions 09 : Vapour Pressure of Solutions || NO DPP | 1h:56m
+9. Solutions 08 : Vapour Pressure of Pure liquid || Vapour Pressure of Solution | 1h:59m
+10. Solutions 07 : Normality || Vapour Pressure of Pure liquid || NO DPP | 1h:54m
+11. Solutions 06 : Strength of Solution || Formality || Normality || Volume Strength of H2O2 | 2h:7m
+12. Solutions 05 : % Concentration terms || Parts Concentration terms || Strength of Solution || Rescheduled @06:30 PM | 1h:58m
+13. Solutions 04 : Interconversion of Molarity and Molality || % Concentration terms | 1h:54m
+14. Solutions 03 : Molarity || Molality || Mole Fraction | 1h:55m
+15. Solutions 02 : Types of Solution || Concentration Terms || Molarity | 1h:52m
+16. Solutions 01 : Solute and Solvent || Types of Solutions || Different Concentration Terms || NO DPP | 1h:43m
+
+1. Chemical Kinetics 13 : Effect of Temperature on Rate || Complex First Order Reactions (Part 03) || NO DPP | 1h:7m
+2. Chemical Kinetics 12 : Effect of Temperature on Rate || Complex First Order Reactions (Part 02) | 1h:36m
+3. Chemical Kinetics 11 : Effect of Temperature on Rate || Complex First Order Reactions | 1h:41m
+4. Chemical Kinetics 10 : Effect of Temperature on Rate (Part 02) | 1h:38m
+5. Chemical Kinetics 09 : Effect of Temperature on Rate | 1h:38m
+6. Chemical Kinetics 08 : First Order Kinetics (Part 04) || NO DPP | 1h:40m
+7. Chemical Kinetics 07 : First Order Kinetics (Part 03) | 1h:35m
+8. Chemical Kinetics 06 : First Order Kinetics (Part 02) | 1h:44m
+9. Chemical Kinetics 05 : First Order Kinetics || NO DPP | 1h:33m
+10. Chemical Kinetics 04 : Homework Discussion || Zero Order Reaction || First Order Reaction | 1h:36m
+11. Chemical Kinetics 03 : Homework Discussion || Mechanism Verification || Zero Order Reaction | 1h:38m
+12. Chemical Kinetics 02 : Factors Affecting Rate || Rate law | 1h:50m
+13. Chemical Kinetics 01 : Home work Discussion || Rate of Reaction || NO DPP | 1h:52m
+
+1. Electrochemistry 06 : Home Work Discussion || Nernst Equation (Part 02) || NO DPP | 1h:33m
+2. Electrochemistry 05 : Home Work Discussion || Nernst Equation | 1h:21m
+3. Electrochemistry 04 : Electrode Potential || Galvanic or Voltaic Cell (Part 04) || NO DPP || Rescheduled @08:00 PM | 1h:3m
+4. Electrochemistry 03 : Electrode Potential || Galvanic or Voltaic Cell (Part 03) || Extra Lecture | 1h:58m
+5. Electrochemistry 02 : Electrode Potential || Galvanic or Voltaic Cell (Part 02) || Rescheduled @08:00 PM | 1h:37m
+6. Electrochemistry 01 : Electrode Potential || Galvanic or Voltaic Cell || NO DPP || Rescheduled @01:00 PM | 1h:55m
+

@@ -6,6 +6,52 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { BookOpen, Clock, Repeat, TrendingUp, ChevronRight, AlertTriangle, Star } from "lucide-react";
+import { useMemo } from "react";
+
+function HeatmapCell({ count, date }: { count: number; date: string }) {
+  const intensity = count === 0 ? 0 : count <= 1 ? 1 : count <= 3 ? 2 : count <= 6 ? 3 : 4;
+  const colors = ["bg-secondary/30", "bg-primary/20", "bg-primary/40", "bg-primary/60", "bg-primary/90"];
+  return (
+    <div
+      className={`w-3 h-3 rounded-sm ${colors[intensity]} transition-colors`}
+      title={`${date}: ${count} activities`}
+    />
+  );
+}
+
+function SubjectHeatmap({ subjectId }: { subjectId: number }) {
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+
+  const gridStart = new Date(today);
+  gridStart.setDate(gridStart.getDate() - 83);
+  const cells: Array<{ date: string; count: number }> = [];
+  for (let i = 0; i < 84; i++) {
+    const d = new Date(gridStart);
+    d.setDate(d.getDate() + i);
+    cells.push({ date: d.toISOString().split("T")[0], count: 0 });
+  }
+
+  const weeks: Array<typeof cells> = [];
+  for (let w = 0; w < 12; w++) weeks.push(cells.slice(w * 7, w * 7 + 7));
+
+  return (
+    <div className="flex gap-1 overflow-x-auto pb-1">
+      <div className="flex flex-col gap-1 mr-1 shrink-0">
+        {["M","T","W","T","F","S","S"].map((d, i) => (
+          <div key={i} className="h-3 text-[9px] text-muted-foreground leading-none flex items-center">{d}</div>
+        ))}
+      </div>
+      {weeks.map((week, wi) => (
+        <div key={wi} className="flex flex-col gap-1 shrink-0">
+          {week.map((cell, di) => (
+            <HeatmapCell key={di} count={cell.count} date={cell.date} />
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
 
 function ChapterCard({ chapter, onClick }: { chapter: any; onClick: () => void }) {
   const masteryColor = chapter.masteryScore >= 70 ? "text-green-400"
@@ -61,7 +107,6 @@ export default function SubjectDashboard() {
 
   return (
     <div className="space-y-6">
-      {/* Subject header */}
       <Card className="bg-card" style={{ borderLeft: `4px solid ${subject.color}` }}>
         <CardContent className="pt-4 pb-4">
           <div className="flex items-center gap-6 flex-wrap">
@@ -82,7 +127,6 @@ export default function SubjectDashboard() {
         </CardContent>
       </Card>
 
-      {/* Stats */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
         {[
           { label: "Hours Studied", value: `${data.hoursStudied}h`, icon: Clock, color: "text-blue-400" },
@@ -102,7 +146,21 @@ export default function SubjectDashboard() {
         ))}
       </div>
 
-      {/* Weak / Strong */}
+      {/* Activity Heatmap */}
+      <Card className="bg-card">
+        <CardHeader className="pb-2">
+          <CardTitle className="text-sm">Activity Heatmap (Last 12 Weeks)</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <SubjectHeatmap subjectId={subjectId} />
+          <div className="flex items-center gap-2 mt-3 text-xs text-muted-foreground">
+            <span>Less</span>
+            {[0,1,2,4,7].map((n,i) => <HeatmapCell key={i} count={n} date="" />)}
+            <span>More</span>
+          </div>
+        </CardContent>
+      </Card>
+
       {((data.weakChapters ?? []).length > 0 || (data.strongChapters ?? []).length > 0) && (
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {(data.weakChapters ?? []).length > 0 && (
@@ -150,7 +208,6 @@ export default function SubjectDashboard() {
         </div>
       )}
 
-      {/* All chapters */}
       <Card className="bg-card">
         <CardHeader className="pb-3">
           <CardTitle className="text-sm flex items-center gap-2">

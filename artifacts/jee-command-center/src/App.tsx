@@ -17,6 +17,8 @@ import Backlog from "@/pages/backlog";
 import Formulas from "@/pages/formulas";
 import Questions from "@/pages/questions";
 import Settings from "@/pages/settings";
+import Calendar from "@/pages/calendar";
+import Elo from "@/pages/elo";
 
 const queryClient = new QueryClient();
 
@@ -35,6 +37,8 @@ function Router() {
         <Route path="/formulas" component={Formulas} />
         <Route path="/questions" component={Questions} />
         <Route path="/settings" component={Settings} />
+        <Route path="/calendar" component={Calendar} />
+        <Route path="/elo" component={Elo} />
         <Route component={NotFound} />
       </Switch>
     </Layout>

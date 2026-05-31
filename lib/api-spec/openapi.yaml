@@ -628,6 +628,195 @@ paths:
               schema:
                 $ref: "#/components/schemas/SubjectDashboard"
 
+  # ── DAILY LOG & ELO ───────────────────────────────────────────────────
+  /daily-log:
+    get:
+      operationId: getDailyLog
+      tags: [dashboard]
+      summary: Get today's (or specific date's) daily log entry
+      parameters:
+        - name: date
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Daily log or null
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - $ref: "#/components/schemas/DailyLog"
+                  - type: "null"
+    post:
+      operationId: submitDailyLog
+      tags: [dashboard]
+      summary: Submit or update daily log and recalculate ELO
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DailyLogInput"
+      responses:
+        "200":
+          description: Log result with ELO delta
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DailyLogResult"
+
+  /daily-log/history:
+    get:
+      operationId: getDailyLogHistory
+      tags: [dashboard]
+      summary: Get daily log history
+      parameters:
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 30
+      responses:
+        "200":
+          description: List of daily logs
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/DailyLog"
+
+  /elo:
+    get:
+      operationId: getEloSummary
+      tags: [dashboard]
+      summary: Get current ELO, history, and monthly targets
+      responses:
+        "200":
+          description: ELO summary
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/EloSummary"
+
+  # ── CALENDAR TASKS ─────────────────────────────────────────────────────
+  /calendar-tasks:
+    get:
+      operationId: listCalendarTasks
+      tags: [dashboard]
+      summary: List calendar tasks, optionally filtered by month/date
+      parameters:
+        - name: month
+          in: query
+          schema:
+            type: string
+        - name: year
+          in: query
+          schema:
+            type: string
+        - name: date
+          in: query
+          schema:
+            type: string
+      responses:
+        "200":
+          description: Calendar tasks
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/CalendarTask"
+    post:
+      operationId: createCalendarTask
+      tags: [dashboard]
+      summary: Create a calendar task
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CalendarTaskInput"
+      responses:
+        "201":
+          description: Created task
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CalendarTask"
+
+  /calendar-tasks/{id}:
+    patch:
+      operationId: updateCalendarTask
+      tags: [dashboard]
+      summary: Update a calendar task
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CalendarTaskUpdate"
+      responses:
+        "200":
+          description: Updated task
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CalendarTask"
+    delete:
+      operationId: deleteCalendarTask
+      tags: [dashboard]
+      summary: Delete a calendar task
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        "204":
+          description: Deleted
+
+  # ── EXPORT / IMPORT ────────────────────────────────────────────────────
+  /export:
+    get:
+      operationId: exportData
+      tags: [dashboard]
+      summary: Export all data as JSON
+      responses:
+        "200":
+          description: Full data export
+          content:
+            application/json:
+              schema:
+                type: object
+
+  /import-data:
+    post:
+      operationId: restoreData
+      tags: [dashboard]
+      summary: Import data from JSON backup
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DataBackupInput"
+      responses:
+        "200":
+          description: Import result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DataBackupResult"
+
   # ── SETTINGS ──────────────────────────────────────────────────────────
   /settings:
     get:
@@ -757,7 +946,7 @@ components:
     # ── LECTURE ──────────────────────────────────────────────────────
     Lecture:
       type: object
-      required: [id, chapterId, subjectId, lectureNumber, title, durationMinutes, dppAvailable, lectureCompleted, homeworkCompleted, notesCompleted, pyqPracticed, modulePracticed, createdAt]
+      required: [id, chapterId, subjectId, lectureNumber, title, durationMinutes, dppAvailable, lectureCompleted, homeworkCompleted, notesCompleted, pyqPracticed, modulePracticed, questionsDone, createdAt]
       properties:
         id:
           type: integer
@@ -791,6 +980,8 @@ components:
           type: boolean
         modulePracticed:
           type: boolean
+        questionsDone:
+          type: integer
         completionDate:
           type: ["string", "null"]
           format: date-time
@@ -844,6 +1035,8 @@ components:
           type: boolean
         modulePracticed:
           type: boolean
+        questionsDone:
+          type: integer
         completionDate:
           type: ["string", "null"]
           format: date-time
@@ -861,14 +1054,14 @@ components:
 
     ImportLecturesInput:
       type: object
-      required: [rawText, subjectName]
+      required: [rawText]
       properties:
         rawText:
           type: string
           description: Raw pasted lecture list text from PW or similar platforms
         subjectName:
           type: string
-          description: Subject to assign these lectures to (Physics, Chemistry, Mathematics)
+          description: Subject to assign these lectures to (Physics, Chemistry, Mathematics, or "auto" for auto-detect)
 
     ImportResult:
       type: object
@@ -1221,7 +1414,7 @@ components:
     # ── SETTINGS ─────────────────────────────────────────────────────
     Settings:
       type: object
-      required: [id, theme, sidebarCollapsed]
+      required: [id, theme, sidebarCollapsed, currentElo, monthlyEloMinTarget, monthlyEloMaxTarget]
       properties:
         id:
           type: integer
@@ -1234,6 +1427,12 @@ components:
           type: ["string", "null"]
         dailyStudyGoalHours:
           type: number
+        currentElo:
+          type: integer
+        monthlyEloMinTarget:
+          type: integer
+        monthlyEloMaxTarget:
+          type: integer
 
     SettingsInput:
       type: object
@@ -1247,3 +1446,207 @@ components:
           type: ["string", "null"]
         dailyStudyGoalHours:
           type: number
+        currentElo:
+          type: integer
+        monthlyEloMinTarget:
+          type: integer
+        monthlyEloMaxTarget:
+          type: integer
+
+    # ── DAILY LOG ────────────────────────────────────────────────────
+    DailyLog:
+      type: object
+      required: [id, date, sleepHours, focusedHours, lecturesTaken, questionsDone, meditationDone, exerciseDone, eloDelta]
+      properties:
+        id:
+          type: integer
+        date:
+          type: string
+        sleepHours:
+          type: number
+        focusedHours:
+          type: number
+        lecturesTaken:
+          type: integer
+        questionsDone:
+          type: integer
+        meditationDone:
+          type: boolean
+        exerciseDone:
+          type: boolean
+        eloDelta:
+          type: integer
+        createdAt:
+          type: string
+          format: date-time
+
+    DailyLogInput:
+      type: object
+      required: [sleepHours, focusedHours, lecturesTaken, questionsDone, meditationDone, exerciseDone]
+      properties:
+        date:
+          type: string
+        sleepHours:
+          type: number
+        focusedHours:
+          type: number
+        lecturesTaken:
+          type: integer
+        questionsDone:
+          type: integer
+        meditationDone:
+          type: boolean
+        exerciseDone:
+          type: boolean
+
+    DailyLogResult:
+      type: object
+      required: [currentElo, delta, reason]
+      properties:
+        log:
+          $ref: "#/components/schemas/DailyLog"
+        currentElo:
+          type: integer
+        delta:
+          type: integer
+        reason:
+          type: string
+
+    EloHistoryEntry:
+      type: object
+      required: [id, date, eloValue, delta, reason]
+      properties:
+        id:
+          type: integer
+        date:
+          type: string
+        eloValue:
+          type: integer
+        delta:
+          type: integer
+        reason:
+          type: string
+
+    EloSummary:
+      type: object
+      required: [currentElo, monthlyEloMinTarget, monthlyEloMaxTarget, history]
+      properties:
+        currentElo:
+          type: integer
+        monthlyEloMinTarget:
+          type: integer
+        monthlyEloMaxTarget:
+          type: integer
+        history:
+          type: array
+          items:
+            $ref: "#/components/schemas/EloHistoryEntry"
+
+    # ── CALENDAR TASK ─────────────────────────────────────────────────
+    CalendarTask:
+      type: object
+      required: [id, title, description, date, completed, color, createdAt]
+      properties:
+        id:
+          type: integer
+        title:
+          type: string
+        description:
+          type: string
+        date:
+          type: string
+        subjectId:
+          type: ["integer", "null"]
+        completed:
+          type: boolean
+        color:
+          type: string
+        createdAt:
+          type: string
+          format: date-time
+
+    CalendarTaskInput:
+      type: object
+      required: [title, date]
+      properties:
+        title:
+          type: string
+        description:
+          type: string
+        date:
+          type: string
+        subjectId:
+          type: ["integer", "null"]
+        color:
+          type: string
+
+    CalendarTaskUpdate:
+      type: object
+      properties:
+        title:
+          type: string
+        description:
+          type: string
+        date:
+          type: string
+        subjectId:
+          type: ["integer", "null"]
+        completed:
+          type: boolean
+        color:
+          type: string
+
+    DataBackupInput:
+      type: object
+      properties:
+        version:
+          type: integer
+        subjects:
+          type: array
+          items:
+            type: object
+        chapters:
+          type: array
+          items:
+            type: object
+        lectures:
+          type: array
+          items:
+            type: object
+        revisions:
+          type: array
+          items:
+            type: object
+        formulas:
+          type: array
+          items:
+            type: object
+        questionStats:
+          type: array
+          items:
+            type: object
+        settings:
+          type: array
+          items:
+            type: object
+        dailyLogs:
+          type: array
+          items:
+            type: object
+        eloHistory:
+          type: array
+          items:
+            type: object
+        calendarTasks:
+          type: array
+          items:
+            type: object
+
+    DataBackupResult:
+      type: object
+      required: [success, message]
+      properties:
+        success:
+          type: boolean
+        message:
+          type: string

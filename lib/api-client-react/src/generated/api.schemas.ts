@@ -71,6 +71,7 @@ export interface Lecture {
   notesCompleted: boolean;
   pyqPracticed: boolean;
   modulePracticed: boolean;
+  questionsDone: number;
   /** @nullable */
   completionDate?: string | null;
   revisionCount?: number;
@@ -99,6 +100,7 @@ export interface LectureUpdate {
   notesCompleted?: boolean;
   pyqPracticed?: boolean;
   modulePracticed?: boolean;
+  questionsDone?: number;
   /** @nullable */
   completionDate?: string | null;
 }
@@ -134,8 +136,8 @@ export interface LectureWithRevisions {
 export interface ImportLecturesInput {
   /** Raw pasted lecture list text from PW or similar platforms */
   rawText: string;
-  /** Subject to assign these lectures to (Physics, Chemistry, Mathematics) */
-  subjectName: string;
+  /** Subject to assign these lectures to (Physics, Chemistry, Mathematics, or "auto" for auto-detect) */
+  subjectName?: string;
 }
 
 export interface ImportResult {
@@ -312,6 +314,9 @@ export interface Settings {
   /** @nullable */
   targetDate?: string | null;
   dailyStudyGoalHours?: number;
+  currentElo: number;
+  monthlyEloMinTarget: number;
+  monthlyEloMaxTarget: number;
 }
 
 export type SettingsInputTheme = typeof SettingsInputTheme[keyof typeof SettingsInputTheme];
@@ -332,6 +337,124 @@ export interface SettingsInput {
   /** @nullable */
   targetDate?: string | null;
   dailyStudyGoalHours?: number;
+  currentElo?: number;
+  monthlyEloMinTarget?: number;
+  monthlyEloMaxTarget?: number;
+}
+
+export interface DailyLog {
+  id: number;
+  date: string;
+  sleepHours: number;
+  focusedHours: number;
+  lecturesTaken: number;
+  questionsDone: number;
+  meditationDone: boolean;
+  exerciseDone: boolean;
+  eloDelta: number;
+  createdAt?: string;
+}
+
+export interface DailyLogInput {
+  date?: string;
+  sleepHours: number;
+  focusedHours: number;
+  lecturesTaken: number;
+  questionsDone: number;
+  meditationDone: boolean;
+  exerciseDone: boolean;
+}
+
+export interface DailyLogResult {
+  log?: DailyLog;
+  currentElo: number;
+  delta: number;
+  reason: string;
+}
+
+export interface EloHistoryEntry {
+  id: number;
+  date: string;
+  eloValue: number;
+  delta: number;
+  reason: string;
+}
+
+export interface EloSummary {
+  currentElo: number;
+  monthlyEloMinTarget: number;
+  monthlyEloMaxTarget: number;
+  history: EloHistoryEntry[];
+}
+
+export interface CalendarTask {
+  id: number;
+  title: string;
+  description: string;
+  date: string;
+  /** @nullable */
+  subjectId?: number | null;
+  completed: boolean;
+  color: string;
+  createdAt: string;
+}
+
+export interface CalendarTaskInput {
+  title: string;
+  description?: string;
+  date: string;
+  /** @nullable */
+  subjectId?: number | null;
+  color?: string;
+}
+
+export interface CalendarTaskUpdate {
+  title?: string;
+  description?: string;
+  date?: string;
+  /** @nullable */
+  subjectId?: number | null;
+  completed?: boolean;
+  color?: string;
+}
+
+export type DataBackupInputSubjectsItem = { [key: string]: unknown };
+
+export type DataBackupInputChaptersItem = { [key: string]: unknown };
+
+export type DataBackupInputLecturesItem = { [key: string]: unknown };
+
+export type DataBackupInputRevisionsItem = { [key: string]: unknown };
+
+export type DataBackupInputFormulasItem = { [key: string]: unknown };
+
+export type DataBackupInputQuestionStatsItem = { [key: string]: unknown };
+
+export type DataBackupInputSettingsItem = { [key: string]: unknown };
+
+export type DataBackupInputDailyLogsItem = { [key: string]: unknown };
+
+export type DataBackupInputEloHistoryItem = { [key: string]: unknown };
+
+export type DataBackupInputCalendarTasksItem = { [key: string]: unknown };
+
+export interface DataBackupInput {
+  version?: number;
+  subjects?: DataBackupInputSubjectsItem[];
+  chapters?: DataBackupInputChaptersItem[];
+  lectures?: DataBackupInputLecturesItem[];
+  revisions?: DataBackupInputRevisionsItem[];
+  formulas?: DataBackupInputFormulasItem[];
+  questionStats?: DataBackupInputQuestionStatsItem[];
+  settings?: DataBackupInputSettingsItem[];
+  dailyLogs?: DataBackupInputDailyLogsItem[];
+  eloHistory?: DataBackupInputEloHistoryItem[];
+  calendarTasks?: DataBackupInputCalendarTasksItem[];
+}
+
+export interface DataBackupResult {
+  success: boolean;
+  message: string;
 }
 
 export type ListChaptersParams = {
@@ -383,4 +506,20 @@ export const GetAnalyticsPeriod = {
   month: 'month',
   all: 'all',
 } as const;
+
+export type GetDailyLogParams = {
+date?: string;
+};
+
+export type GetDailyLogHistoryParams = {
+limit?: number;
+};
+
+export type ListCalendarTasksParams = {
+month?: string;
+year?: string;
+date?: string;
+};
+
+export type ExportData200 = { [key: string]: unknown };
 

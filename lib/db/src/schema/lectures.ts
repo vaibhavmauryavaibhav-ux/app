@@ -19,6 +19,7 @@ export const lecturesTable = pgTable("lectures", {
   notesCompleted: boolean("notes_completed").notNull().default(false),
   pyqPracticed: boolean("pyq_practiced").notNull().default(false),
   modulePracticed: boolean("module_practiced").notNull().default(false),
+  questionsDone: integer("questions_done").notNull().default(0),
   completionDate: timestamp("completion_date", { withTimezone: true }),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
 });

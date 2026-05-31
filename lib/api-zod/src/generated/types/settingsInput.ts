@@ -13,4 +13,7 @@ export interface SettingsInput {
   /** @nullable */
   targetDate?: string | null;
   dailyStudyGoalHours?: number;
+  currentElo?: number;
+  monthlyEloMinTarget?: number;
+  monthlyEloMaxTarget?: number;
 }

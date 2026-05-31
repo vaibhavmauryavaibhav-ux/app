@@ -1,11 +1,13 @@
+import { useState } from "react";
 import { useParams, useLocation } from "wouter";
 import { useGetChapter, useListLectures, useCompleteLecture, useUpdateLecture, getGetChapterQueryKey, getListLecturesQueryKey } from "@workspace/api-client-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { Progress } from "@/components/ui/progress";
 import { Skeleton } from "@/components/ui/skeleton";
-import { CheckCircle, Circle, Clock, BookOpen, PenLine, Search, ChevronLeft, Tag, Video } from "lucide-react";
+import { CheckCircle, Circle, Clock, BookOpen, PenLine, Search, ChevronLeft, Tag, HelpCircle } from "lucide-react";
 import { useQueryClient } from "@tanstack/react-query";
 import { useToast } from "@/hooks/use-toast";
 
@@ -23,6 +25,53 @@ function TaskToggle({ done, onClick, icon: Icon, label }: {
       <Icon className="h-3 w-3" />
       <span className="hidden sm:inline">{label}</span>
     </button>
+  );
+}
+
+function QuestionsDoneInput({ lectureId, current, onUpdate }: { lectureId: number; current: number; onUpdate: () => void }) {
+  const [val, setVal] = useState(String(current));
+  const [editing, setEditing] = useState(false);
+  const updateLec = useUpdateLecture();
+
+  const handleSave = () => {
+    const num = parseInt(val) || 0;
+    updateLec.mutate({ id: lectureId, data: { questionsDone: num } as any }, {
+      onSuccess: () => { onUpdate(); setEditing(false); }
+    });
+  };
+
+  if (!editing) {
+    return (
+      <button
+        onClick={() => { setVal(String(current)); setEditing(true); }}
+        className={`flex items-center gap-1 text-xs px-2 py-1 rounded border transition-colors ${
+          current > 0 ? "bg-yellow-500/20 text-yellow-400 border-yellow-500/30" : "bg-secondary/50 text-muted-foreground border-border hover:text-foreground"
+        }`}
+      >
+        <HelpCircle className="h-3 w-3" />
+        <span>{current > 0 ? `${current}Q` : "Qs"}</span>
+      </button>
+    );
+  }
+
+  return (
+    <div className="flex items-center gap-1">
+      <Input
+        type="number"
+        min={0}
+        value={val}
+        onChange={e => setVal(e.target.value)}
+        className="h-6 w-16 text-xs font-mono px-1.5"
+        autoFocus
+        onKeyDown={e => { if (e.key === "Enter") handleSave(); if (e.key === "Escape") setEditing(false); }}
+      />
+      <button onClick={handleSave} className="text-xs px-1.5 py-0.5 rounded bg-primary/20 text-primary border border-primary/30 hover:bg-primary/30 transition-colors">
+        ✓
+      </button>
+      <button onClick={() => setEditing(false)} className="text-xs px-1.5 py-0.5 rounded bg-secondary/50 text-muted-foreground border border-border hover:text-foreground transition-colors">
+        ✕
+      </button>
+    </div>
   );
 }
 
@@ -65,16 +114,15 @@ export default function ChapterDetail() {
   if (!chapter) return <div className="text-muted-foreground text-center py-20">Chapter not found</div>;
 
   const lecs = lectures ?? [];
+  const totalQsDone = lecs.reduce((sum, l) => sum + ((l as any).questionsDone ?? 0), 0);
 
   return (
     <div className="space-y-6">
-      {/* Back button */}
       <button onClick={() => navigate(-1 as any)} className="flex items-center gap-1 text-sm text-muted-foreground hover:text-foreground transition-colors">
         <ChevronLeft className="h-4 w-4" />
         Back
       </button>
 
-      {/* Chapter header */}
       <Card className="bg-card">
         <CardContent className="pt-4 pb-4">
           <div className="flex items-start gap-6 flex-wrap">
@@ -83,6 +131,9 @@ export default function ChapterDetail() {
               <p className="text-sm text-muted-foreground mt-0.5">
                 {chapter.completedLectures}/{chapter.totalLectures} lectures · {Math.round(chapter.completedMinutes / 60 * 10) / 10}h / {Math.round(chapter.totalMinutes / 60 * 10) / 10}h
               </p>
+              {totalQsDone > 0 && (
+                <p className="text-xs text-yellow-400 mt-0.5 font-mono">{totalQsDone} questions done across all lectures</p>
+              )}
               <div className="flex gap-4 mt-3">
                 <Progress value={(chapter.completedLectures / Math.max(chapter.totalLectures, 1)) * 100} className="h-1.5 flex-1" />
                 <span className="text-xs font-mono text-muted-foreground shrink-0">
@@ -107,7 +158,6 @@ export default function ChapterDetail() {
         </CardContent>
       </Card>
 
-      {/* Lectures list */}
       <Card className="bg-card">
         <CardHeader className="pb-3">
           <CardTitle className="text-sm flex items-center gap-2">
@@ -145,33 +195,33 @@ export default function ChapterDetail() {
                         {l.isRecorded && <Badge variant="outline" className="text-xs shrink-0">Recorded</Badge>}
                         {!l.dppAvailable && <Badge variant="destructive" className="text-xs shrink-0">No DPP</Badge>}
                       </div>
-                      <div className="flex items-center gap-4 mt-1.5 flex-wrap">
+                      <div className="flex items-center gap-2 mt-1.5 flex-wrap">
                         <span className="flex items-center gap-1 text-xs text-muted-foreground">
                           <Clock className="h-3 w-3" />
                           {l.durationMinutes > 0 ? `${Math.floor(l.durationMinutes / 60)}h ${l.durationMinutes % 60}m` : "—"}
                         </span>
+
+                        {/* Questions done — always visible */}
+                        <QuestionsDoneInput
+                          lectureId={l.id}
+                          current={l.questionsDone ?? 0}
+                          onUpdate={invalidate}
+                        />
+
                         {l.lectureCompleted && (
                           <div className="flex items-center gap-1.5 flex-wrap">
-                            <TaskToggle
-                              done={l.homeworkCompleted}
+                            <TaskToggle done={l.homeworkCompleted}
                               onClick={() => toggleTask(l.id, "homeworkCompleted", l.homeworkCompleted)}
-                              icon={PenLine} label="HW"
-                            />
-                            <TaskToggle
-                              done={l.notesCompleted}
+                              icon={PenLine} label="HW" />
+                            <TaskToggle done={l.notesCompleted}
                               onClick={() => toggleTask(l.id, "notesCompleted", l.notesCompleted)}
-                              icon={BookOpen} label="Notes"
-                            />
-                            <TaskToggle
-                              done={l.pyqPracticed}
+                              icon={BookOpen} label="Notes" />
+                            <TaskToggle done={l.pyqPracticed}
                               onClick={() => toggleTask(l.id, "pyqPracticed", l.pyqPracticed)}
-                              icon={Search} label="PYQ"
-                            />
-                            <TaskToggle
-                              done={l.modulePracticed}
+                              icon={Search} label="PYQ" />
+                            <TaskToggle done={l.modulePracticed}
                               onClick={() => toggleTask(l.id, "modulePracticed", l.modulePracticed)}
-                              icon={Tag} label="Module"
-                            />
+                              icon={Tag} label="Module" />
                             <span className="text-xs text-muted-foreground font-mono">
                               {l.revisionCount ?? 0} revisions
                             </span>

@@ -1,32 +1,35 @@
 import { useState } from "react";
-import { useImportLectures, useListSubjects } from "@workspace/api-client-react";
+import { useImportLectures } from "@workspace/api-client-react";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Badge } from "@/components/ui/badge";
 import { Label } from "@/components/ui/label";
-import { Upload, CheckCircle, AlertCircle, BookOpen, Clock, FolderOpen } from "lucide-react";
+import { Upload, CheckCircle, AlertCircle, BookOpen, Clock, FolderOpen, Sparkles } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
+import { useQueryClient } from "@tanstack/react-query";
+import { getListSubjectsQueryKey } from "@workspace/api-client-react";
 
-const SAMPLE_TEXT = `1. Kinematics 01 : Introduction to Motion || Distance & Displacement | 1h:33m
-2. Kinematics 02 : Speed & Velocity || Acceleration | 2h:10m
-3. Kinematics 03 : Equations of Motion || NO DPP | 1h:45m
-4. Laws of Motion 01 : Newton's Laws || Free Body Diagram | 2h:26m
-5. Laws of Motion 02 : Friction | 1h:52m`;
+const SAMPLE_TEXT = `1. Relations and Functions 01 : Cartesian Product of Sets || Defining Relations | 1h:46m
+2. Relations and Functions 02 : More Examples on Relations | 1h:47m
+1. Electrostatics 01 : Electric Charge || Properties | 2h
+2. Electrostatics 02 : Method of Charging | 1h:53m
+1. Solutions 01 : Solute and Solvent || Types of Solutions | 1h:43m
+2. Solutions 02 : Types of Solution || Concentration Terms | 1h:52m`;
 
 export default function Import() {
   const [rawText, setRawText] = useState("");
-  const [subjectName, setSubjectName] = useState("Physics");
+  const [subjectName, setSubjectName] = useState("auto");
   const [result, setResult] = useState<{
     chaptersCreated: number;
     lecturesCreated: number;
     totalMinutes: number;
   } | null>(null);
 
-  const { data: subjects } = useListSubjects();
   const importMutation = useImportLectures();
   const { toast } = useToast();
+  const qc = useQueryClient();
 
   const lineCount = rawText.split("\n").filter(l => l.trim()).length;
 
@@ -36,10 +39,11 @@ export default function Import() {
       return;
     }
     importMutation.mutate(
-      { data: { rawText, subjectName } },
+      { data: { rawText, subjectName: subjectName === "auto" ? undefined : subjectName } },
       {
         onSuccess: (data) => {
           setResult(data);
+          qc.invalidateQueries({ queryKey: getListSubjectsQueryKey() });
           toast({ title: "Import successful!", description: `${data.lecturesCreated} lectures imported across ${data.chaptersCreated} chapters.` });
           setRawText("");
         },
@@ -55,7 +59,6 @@ export default function Import() {
   return (
     <div className="max-w-4xl mx-auto space-y-6">
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-        {/* Main import card */}
         <Card className="lg:col-span-2 bg-card">
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
@@ -63,25 +66,34 @@ export default function Import() {
               Paste Lecture List
             </CardTitle>
             <CardDescription>
-              Paste lectures from Physics Wallah batch in the format used in course pages.
+              Paste lectures from Physics Wallah batch. Use "Auto-detect" to import multiple subjects at once.
             </CardDescription>
           </CardHeader>
           <CardContent className="space-y-4">
             <div className="space-y-2">
-              <Label>Subject</Label>
+              <Label>Subject Assignment</Label>
               <Select value={subjectName} onValueChange={setSubjectName}>
                 <SelectTrigger className="w-full">
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  {subjects?.map(s => (
-                    <SelectItem key={s.id} value={s.name}>{s.name}</SelectItem>
-                  ))}
+                  <SelectItem value="auto">
+                    <span className="flex items-center gap-2">
+                      <Sparkles className="h-3.5 w-3.5 text-primary" />
+                      Auto-detect (multi-subject)
+                    </span>
+                  </SelectItem>
                   <SelectItem value="Physics">Physics</SelectItem>
                   <SelectItem value="Chemistry">Chemistry</SelectItem>
                   <SelectItem value="Mathematics">Mathematics</SelectItem>
                 </SelectContent>
               </Select>
+              {subjectName === "auto" && (
+                <p className="text-xs text-muted-foreground flex items-center gap-1">
+                  <Sparkles className="h-3 w-3 text-primary" />
+                  Chapter names are used to auto-assign subjects. Works great for mixed JEE data.
+                </p>
+              )}
             </div>
 
             <div className="space-y-2">
@@ -107,19 +119,14 @@ export default function Import() {
               >
                 {importMutation.isPending ? "Importing..." : "Import Lectures"}
               </Button>
-              <Button
-                variant="outline"
-                onClick={() => setRawText(SAMPLE_TEXT)}
-              >
+              <Button variant="outline" onClick={() => setRawText(SAMPLE_TEXT)}>
                 Load Sample
               </Button>
             </div>
           </CardContent>
         </Card>
 
-        {/* Right column */}
         <div className="space-y-4">
-          {/* Result card */}
           {result && (
             <Card className="bg-card border-green-500/30">
               <CardHeader className="pb-2">
@@ -148,7 +155,6 @@ export default function Import() {
             </Card>
           )}
 
-          {/* Format guide */}
           <Card className="bg-card">
             <CardHeader className="pb-2">
               <CardTitle className="text-sm flex items-center gap-2">
@@ -157,14 +163,14 @@ export default function Import() {
               </CardTitle>
             </CardHeader>
             <CardContent className="space-y-2 text-xs text-muted-foreground">
-              <p>Each line should follow the PW batch format:</p>
+              <p>Each line follows the PW batch format:</p>
               <div className="bg-background rounded p-2 font-mono text-xs border border-border leading-relaxed">
                 <div className="text-yellow-400">N. Chapter Name NN :</div>
                 <div className="text-green-400">Title || Subtitle</div>
                 <div className="text-blue-400">| 2h:30m</div>
               </div>
               <ul className="space-y-1 list-disc list-inside">
-                <li>Chapter + lecture number auto-detected</li>
+                <li>Auto-detect assigns correct subjects</li>
                 <li>Duration parsed (1h:30m, 45m, 2h)</li>
                 <li>Tags: NO DPP, Extra Lecture, Recorded</li>
                 <li>Duplicate lectures are skipped</li>

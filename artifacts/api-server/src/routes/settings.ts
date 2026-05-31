@@ -12,6 +12,9 @@ async function getOrCreateSettings() {
     theme: "dark",
     sidebarCollapsed: false,
     dailyStudyGoalHours: 6,
+    currentElo: 1200,
+    monthlyEloMinTarget: 1100,
+    monthlyEloMaxTarget: 1500,
   }).returning();
   return created;
 }
@@ -29,6 +32,9 @@ router.put("/settings", async (req, res) => {
   if (body.sidebarCollapsed !== undefined) updates.sidebarCollapsed = body.sidebarCollapsed;
   if (body.targetDate !== undefined) updates.targetDate = body.targetDate ? new Date(body.targetDate) : null;
   if (body.dailyStudyGoalHours !== undefined) updates.dailyStudyGoalHours = body.dailyStudyGoalHours;
+  if ((body as any).currentElo !== undefined) updates.currentElo = (body as any).currentElo;
+  if ((body as any).monthlyEloMinTarget !== undefined) updates.monthlyEloMinTarget = (body as any).monthlyEloMinTarget;
+  if ((body as any).monthlyEloMaxTarget !== undefined) updates.monthlyEloMaxTarget = (body as any).monthlyEloMaxTarget;
   const [updated] = await db.update(settingsTable).set(updates).where(eq(settingsTable.id, settings.id)).returning();
   res.json(updated);
 });

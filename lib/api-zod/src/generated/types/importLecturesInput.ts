@@ -9,6 +9,6 @@
 export interface ImportLecturesInput {
   /** Raw pasted lecture list text from PW or similar platforms */
   rawText: string;
-  /** Subject to assign these lectures to (Physics, Chemistry, Mathematics) */
-  subjectName: string;
+  /** Subject to assign these lectures to (Physics, Chemistry, Mathematics, or "auto" for auto-detect) */
+  subjectName?: string;
 }

@@ -23,6 +23,7 @@ export interface Lecture {
   notesCompleted: boolean;
   pyqPracticed: boolean;
   modulePracticed: boolean;
+  questionsDone: number;
   /** @nullable */
   completionDate?: Date | null;
   revisionCount?: number;

@@ -205,6 +205,7 @@ export const ListLecturesResponseItem = zod.object({
   "notesCompleted": zod.boolean(),
   "pyqPracticed": zod.boolean(),
   "modulePracticed": zod.boolean(),
+  "questionsDone": zod.number(),
   "completionDate": zod.coerce.date().nullish(),
   "revisionCount": zod.number().optional(),
   "createdAt": zod.coerce.date()
@@ -234,7 +235,7 @@ export const CreateLectureBody = zod.object({
  */
 export const ImportLecturesBody = zod.object({
   "rawText": zod.string().describe('Raw pasted lecture list text from PW or similar platforms'),
-  "subjectName": zod.string().describe('Subject to assign these lectures to (Physics, Chemistry, Mathematics)')
+  "subjectName": zod.string().optional().describe('Subject to assign these lectures to (Physics, Chemistry, Mathematics, or \"auto\" for auto-detect)')
 })
 
 export const ImportLecturesResponse = zod.object({
@@ -284,6 +285,7 @@ export const GetLectureResponse = zod.object({
   "notesCompleted": zod.boolean(),
   "pyqPracticed": zod.boolean(),
   "modulePracticed": zod.boolean(),
+  "questionsDone": zod.number(),
   "completionDate": zod.coerce.date().nullish(),
   "revisionCount": zod.number().optional(),
   "createdAt": zod.coerce.date()
@@ -306,6 +308,7 @@ export const UpdateLectureBody = zod.object({
   "notesCompleted": zod.boolean().optional(),
   "pyqPracticed": zod.boolean().optional(),
   "modulePracticed": zod.boolean().optional(),
+  "questionsDone": zod.number().optional(),
   "completionDate": zod.coerce.date().nullish()
 })
 
@@ -326,6 +329,7 @@ export const UpdateLectureResponse = zod.object({
   "notesCompleted": zod.boolean(),
   "pyqPracticed": zod.boolean(),
   "modulePracticed": zod.boolean(),
+  "questionsDone": zod.number(),
   "completionDate": zod.coerce.date().nullish(),
   "revisionCount": zod.number().optional(),
   "createdAt": zod.coerce.date()
@@ -365,6 +369,7 @@ export const CompleteLectureResponse = zod.object({
   "notesCompleted": zod.boolean(),
   "pyqPracticed": zod.boolean(),
   "modulePracticed": zod.boolean(),
+  "questionsDone": zod.number(),
   "completionDate": zod.coerce.date().nullish(),
   "revisionCount": zod.number().optional(),
   "createdAt": zod.coerce.date()
@@ -595,6 +600,7 @@ export const GetDailyCommandCenterResponse = zod.object({
   "notesCompleted": zod.boolean(),
   "pyqPracticed": zod.boolean(),
   "modulePracticed": zod.boolean(),
+  "questionsDone": zod.number(),
   "completionDate": zod.coerce.date().nullish(),
   "revisionCount": zod.number().optional(),
   "createdAt": zod.coerce.date()
@@ -616,6 +622,7 @@ export const GetDailyCommandCenterResponse = zod.object({
   "notesCompleted": zod.boolean(),
   "pyqPracticed": zod.boolean(),
   "modulePracticed": zod.boolean(),
+  "questionsDone": zod.number(),
   "completionDate": zod.coerce.date().nullish(),
   "revisionCount": zod.number().optional(),
   "createdAt": zod.coerce.date()
@@ -637,6 +644,7 @@ export const GetDailyCommandCenterResponse = zod.object({
   "notesCompleted": zod.boolean(),
   "pyqPracticed": zod.boolean(),
   "modulePracticed": zod.boolean(),
+  "questionsDone": zod.number(),
   "completionDate": zod.coerce.date().nullish(),
   "revisionCount": zod.number().optional(),
   "createdAt": zod.coerce.date()
@@ -658,6 +666,7 @@ export const GetDailyCommandCenterResponse = zod.object({
   "notesCompleted": zod.boolean(),
   "pyqPracticed": zod.boolean(),
   "modulePracticed": zod.boolean(),
+  "questionsDone": zod.number(),
   "completionDate": zod.coerce.date().nullish(),
   "revisionCount": zod.number().optional(),
   "createdAt": zod.coerce.date()
@@ -813,6 +822,221 @@ export const GetSubjectDashboardResponse = zod.object({
 
 
 /**
+ * @summary Get today's (or specific date's) daily log entry
+ */
+export const GetDailyLogQueryParams = zod.object({
+  "date": zod.coerce.string().optional()
+})
+
+export const GetDailyLogResponse = zod.union([zod.object({
+  "id": zod.number(),
+  "date": zod.string(),
+  "sleepHours": zod.number(),
+  "focusedHours": zod.number(),
+  "lecturesTaken": zod.number(),
+  "questionsDone": zod.number(),
+  "meditationDone": zod.boolean(),
+  "exerciseDone": zod.boolean(),
+  "eloDelta": zod.number(),
+  "createdAt": zod.coerce.date().optional()
+}),zod.null()])
+
+
+/**
+ * @summary Submit or update daily log and recalculate ELO
+ */
+export const SubmitDailyLogBody = zod.object({
+  "date": zod.string().optional(),
+  "sleepHours": zod.number(),
+  "focusedHours": zod.number(),
+  "lecturesTaken": zod.number(),
+  "questionsDone": zod.number(),
+  "meditationDone": zod.boolean(),
+  "exerciseDone": zod.boolean()
+})
+
+export const SubmitDailyLogResponse = zod.object({
+  "log": zod.object({
+  "id": zod.number(),
+  "date": zod.string(),
+  "sleepHours": zod.number(),
+  "focusedHours": zod.number(),
+  "lecturesTaken": zod.number(),
+  "questionsDone": zod.number(),
+  "meditationDone": zod.boolean(),
+  "exerciseDone": zod.boolean(),
+  "eloDelta": zod.number(),
+  "createdAt": zod.coerce.date().optional()
+}).optional(),
+  "currentElo": zod.number(),
+  "delta": zod.number(),
+  "reason": zod.string()
+})
+
+
+/**
+ * @summary Get daily log history
+ */
+export const getDailyLogHistoryQueryLimitDefault = 30;
+
+export const GetDailyLogHistoryQueryParams = zod.object({
+  "limit": zod.coerce.number().default(getDailyLogHistoryQueryLimitDefault)
+})
+
+export const GetDailyLogHistoryResponseItem = zod.object({
+  "id": zod.number(),
+  "date": zod.string(),
+  "sleepHours": zod.number(),
+  "focusedHours": zod.number(),
+  "lecturesTaken": zod.number(),
+  "questionsDone": zod.number(),
+  "meditationDone": zod.boolean(),
+  "exerciseDone": zod.boolean(),
+  "eloDelta": zod.number(),
+  "createdAt": zod.coerce.date().optional()
+})
+export const GetDailyLogHistoryResponse = zod.array(GetDailyLogHistoryResponseItem)
+
+
+/**
+ * @summary Get current ELO, history, and monthly targets
+ */
+export const GetEloSummaryResponse = zod.object({
+  "currentElo": zod.number(),
+  "monthlyEloMinTarget": zod.number(),
+  "monthlyEloMaxTarget": zod.number(),
+  "history": zod.array(zod.object({
+  "id": zod.number(),
+  "date": zod.string(),
+  "eloValue": zod.number(),
+  "delta": zod.number(),
+  "reason": zod.string()
+}))
+})
+
+
+/**
+ * @summary List calendar tasks, optionally filtered by month/date
+ */
+export const ListCalendarTasksQueryParams = zod.object({
+  "month": zod.coerce.string().optional(),
+  "year": zod.coerce.string().optional(),
+  "date": zod.coerce.string().optional()
+})
+
+export const ListCalendarTasksResponseItem = zod.object({
+  "id": zod.number(),
+  "title": zod.string(),
+  "description": zod.string(),
+  "date": zod.string(),
+  "subjectId": zod.number().nullish(),
+  "completed": zod.boolean(),
+  "color": zod.string(),
+  "createdAt": zod.coerce.date()
+})
+export const ListCalendarTasksResponse = zod.array(ListCalendarTasksResponseItem)
+
+
+/**
+ * @summary Create a calendar task
+ */
+export const CreateCalendarTaskBody = zod.object({
+  "title": zod.string(),
+  "description": zod.string().optional(),
+  "date": zod.string(),
+  "subjectId": zod.number().nullish(),
+  "color": zod.string().optional()
+})
+
+
+/**
+ * @summary Update a calendar task
+ */
+export const UpdateCalendarTaskParams = zod.object({
+  "id": zod.coerce.number()
+})
+
+export const UpdateCalendarTaskBody = zod.object({
+  "title": zod.string().optional(),
+  "description": zod.string().optional(),
+  "date": zod.string().optional(),
+  "subjectId": zod.number().nullish(),
+  "completed": zod.boolean().optional(),
+  "color": zod.string().optional()
+})
+
+export const UpdateCalendarTaskResponse = zod.object({
+  "id": zod.number(),
+  "title": zod.string(),
+  "description": zod.string(),
+  "date": zod.string(),
+  "subjectId": zod.number().nullish(),
+  "completed": zod.boolean(),
+  "color": zod.string(),
+  "createdAt": zod.coerce.date()
+})
+
+
+/**
+ * @summary Delete a calendar task
+ */
+export const DeleteCalendarTaskParams = zod.object({
+  "id": zod.coerce.number()
+})
+
+
+/**
+ * @summary Export all data as JSON
+ */
+export const ExportDataResponse = zod.object({
+
+}).passthrough()
+
+
+/**
+ * @summary Import data from JSON backup
+ */
+export const RestoreDataBody = zod.object({
+  "version": zod.number().optional(),
+  "subjects": zod.array(zod.object({
+
+}).passthrough()).optional(),
+  "chapters": zod.array(zod.object({
+
+}).passthrough()).optional(),
+  "lectures": zod.array(zod.object({
+
+}).passthrough()).optional(),
+  "revisions": zod.array(zod.object({
+
+}).passthrough()).optional(),
+  "formulas": zod.array(zod.object({
+
+}).passthrough()).optional(),
+  "questionStats": zod.array(zod.object({
+
+}).passthrough()).optional(),
+  "settings": zod.array(zod.object({
+
+}).passthrough()).optional(),
+  "dailyLogs": zod.array(zod.object({
+
+}).passthrough()).optional(),
+  "eloHistory": zod.array(zod.object({
+
+}).passthrough()).optional(),
+  "calendarTasks": zod.array(zod.object({
+
+}).passthrough()).optional()
+})
+
+export const RestoreDataResponse = zod.object({
+  "success": zod.boolean(),
+  "message": zod.string()
+})
+
+
+/**
  * @summary Get user settings (theme, preferences)
  */
 export const GetSettingsResponse = zod.object({
@@ -820,7 +1044,10 @@ export const GetSettingsResponse = zod.object({
   "theme": zod.enum(['dark', 'amoled', 'cyberpunk', 'nord', 'dracula', 'light']),
   "sidebarCollapsed": zod.boolean(),
   "targetDate": zod.string().nullish(),
-  "dailyStudyGoalHours": zod.number().optional()
+  "dailyStudyGoalHours": zod.number().optional(),
+  "currentElo": zod.number(),
+  "monthlyEloMinTarget": zod.number(),
+  "monthlyEloMaxTarget": zod.number()
 })
 
 
@@ -831,7 +1058,10 @@ export const UpdateSettingsBody = zod.object({
   "theme": zod.enum(['dark', 'amoled', 'cyberpunk', 'nord', 'dracula', 'light']).optional(),
   "sidebarCollapsed": zod.boolean().optional(),
   "targetDate": zod.string().nullish(),
-  "dailyStudyGoalHours": zod.number().optional()
+  "dailyStudyGoalHours": zod.number().optional(),
+  "currentElo": zod.number().optional(),
+  "monthlyEloMinTarget": zod.number().optional(),
+  "monthlyEloMaxTarget": zod.number().optional()
 })
 
 export const UpdateSettingsResponse = zod.object({
@@ -839,7 +1069,10 @@ export const UpdateSettingsResponse = zod.object({
   "theme": zod.enum(['dark', 'amoled', 'cyberpunk', 'nord', 'dracula', 'light']),
   "sidebarCollapsed": zod.boolean(),
   "targetDate": zod.string().nullish(),
-  "dailyStudyGoalHours": zod.number().optional()
+  "dailyStudyGoalHours": zod.number().optional(),
+  "currentElo": zod.number(),
+  "monthlyEloMinTarget": zod.number(),
+  "monthlyEloMaxTarget": zod.number()
 })
 
 
