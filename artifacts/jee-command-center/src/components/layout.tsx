@@ -32,7 +32,7 @@ const NAV_ITEMS: NavItem[] = [
 ];
 
 const SUBJECT_ITEMS: NavItem[] = [
-  { href: "/subject/1", label: "mATHS", icon: Atom, color: "#3b82f6" },
+  { href: "/subject/1", label: "Physics", icon: Atom, color: "#3b82f6" },
   { href: "/subject/2", label: "Chemistry", icon: TestTube2, color: "#10b981" },
   { href: "/subject/3", label: "Mathematics", icon: FunctionSquare, color: "#f59e0b" },
 ];
